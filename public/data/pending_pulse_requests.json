@@ -1,5 +1,113 @@
 [
   {
+    "name": "qwen4-35b-looped-vs-stock-eval",
+    "type": "Dataset",
+    "summary": "Qwen4-35B-A3B: Stock (T=1) vs Looped (T=3) Paired evaluation of Qwen4-35B-A3B-FP8 (T=1) vs Looped-Qwen4-35B-A3B (T=3, LoopCD off) across 475 evaluations per arm (950 traces). Results Suite Stock T=1 Looped T=3 Delta Paired (+W / -L, p) Mean Tokens Speed AIME 2024 (avg@5, n=150) 89.33% (134/150) 89.33% (134/150) 0.00 pp +5 / -5 (p = 1.00) 7,368 -> 7,596 2.06x slower AIME 2025 (avg@5, n=150) 89.33% (134/150) 85.33% (128/150) -4.00 pp +4 / -10 (p =… See the full description on the dataset page:.",
+    "task": "AI Coding",
+    "license": "MIT",
+    "year": 2026,
+    "org": "akhilaaa3",
+    "size": "n<1K",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"akhilaaa3/qwen4-35b-looped-vs-stock-eval\")",
+    "benchmarks": "Hugging Face Likes: 258, Downloads: 7,604",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/akhilaaa3/qwen4-35b-looped-vs-stock-eval",
+    "citations": [
+      {
+        "text": "akhilaaa3/qwen4-35b-looped-vs-stock-eval on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/akhilaaa3/qwen4-35b-looped-vs-stock-eval"
+      }
+    ],
+    "description": "Qwen4-35B-A3B: Stock (T=1) vs Looped (T=3) Paired evaluation of Qwen4-35B-A3B-FP8 (T=1) vs Looped-Qwen4-35B-A3B (T=3, LoopCD off) across 475 evaluations per arm (950 traces). Results Suite Stock T=1 Looped T=3 Delta Paired (+W / -L, p) Mean Tokens Speed AIME 2024 (avg@5, n=150) 89.33% (134/150) 89.33% (134/150) 0.00 pp +5 / -5 (p = 1.00) 7,368 -> 7,596 2.06x slower AIME 2025 (avg@5, n=150) 89.33% (134/150) 85.33% (128/150) -4.00 pp +4 / -10 (p =… See the full description on the dataset page:.",
+    "created_at": "2026-12-12T16:21:24.845Z"
+  },
+  {
+    "name": "ACE-Music-V1-Flash",
+    "type": "Model",
+    "summary": "Open-weights Audio model developed by ACE-Music.",
+    "task": "Audio",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "ACE-Music",
+    "size": "Open Weights",
+    "architecture": "ACE-Music text to audio architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"ACE-Music/ACE-Music-V1-Flash\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"ACE-Music/ACE-Music-V1-Flash\")",
+    "benchmarks": "Hugging Face Likes: 363, Downloads: 1,251",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "citations": [
+      {
+        "text": "ACE-Music/ACE-Music-V1-Flash on Hugging Face",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+      }
+    ],
+    "description": "Open-weights Audio model developed by ACE-Music.",
+    "created_at": "2026-12-12T16:21:24.845Z"
+  },
+  {
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+    "type": "Model",
+    "summary": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the deepseek-flash API model name.",
+    "task": "NLP",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "DeepSeek AI",
+    "size": "1049k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"deepseek/deepseek-v4.1-flash-1017:tee\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
+    "citations": [
+      {
+        "text": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE) on OpenRouter",
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee"
+      }
+    ],
+    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the deepseek-flash API model name.",
+    "created_at": "2026-12-12T16:21:24.845Z"
+  },
+  {
+    "name": "Nex N3-Flash-Preview",
+    "type": "Model",
+    "summary": "Frontier Research model by MOSS AI benchmarked on Artificial Analysis with an Intelligence Index of 30.3 and a verified 1049k Context window.",
+    "task": "Research",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "MOSS AI",
+    "size": "1049k Context · Proprietary Model",
+    "architecture": "Proprietary frontier neural architecture developed by MOSS AI, featuring native 1049k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/nex-n3-flash-preview",
+    "benchmarks": "Context Window: 1049k Context, Intelligence Index: 30.3, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/nex-n3-flash-preview",
+    "citations": [
+      {
+        "text": "Nex N3-Flash-Preview on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/nex-n3-flash-preview"
+      },
+      {
+        "text": "Nex N3-Flash-Preview Inference Providers",
+        "url": "https://artificialanalysis.ai/models/nex-n3-flash-preview/providers"
+      }
+    ],
+    "description": "Frontier Research model by MOSS AI benchmarked on Artificial Analysis with an Intelligence Index of 30.3 and a verified 1049k Context window.",
+    "created_at": "2026-12-12T16:21:24.844Z"
+  },
+  {
     "name": "DCLM-X",
     "type": "Dataset",
     "summary": "DCLM-X English web text filtered from DCLM baseline, exact-deduplicated. 41.3M documents, about 67.7B tokens. Results Proxy runs: a 5M-parameter model trained on 1.5B tokens, with this set as the 73% language share (the rest is a fixed 25% maths and 2% code mix). Each row is the mean of 2 seeds. II is an intelligence index built from HellaSwag, ARC, PIQA and arithmetic (higher is better). Benchmark columns are final accuracies (%). Dataset Final II… See the full description on the dataset page:.",

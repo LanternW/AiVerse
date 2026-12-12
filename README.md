@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-12)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **GPT-6.3 Astra** (`Model`), **DeepSeek: DeepSeek V4.1 Flash 1017** (`Model`), **Nanbeige4.3-3B** (`Model`), **DCLM-X** (`Dataset`) |
+| 📥 **Queued for Review** | **Nex N3-Flash-Preview** (`Model`), **DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)** (`Model`), **ACE-Music-V1-Flash** (`Model`), **qwen4-35b-looped-vs-stock-eval** (`Dataset`) |
 | 🌟 **Tool of the Day** | **DeepSeek Chat** (DeepSeek AI) — [Explore](https://chat.deepseek.com) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
 | 📜 **Top Daily Paper** | [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any ...](https://huggingface.co/papers/2612.09231) |
-| 🛡️ **Catalog Links Checked** | **24/25** operational |
-| 🕒 **Last Synchronized** | `Sat, 12 Dec 2026 00:05:24 GMT` |
+| 🛡️ **Catalog Links Checked** | **23/25** operational |
+| 🕒 **Last Synchronized** | `Sat, 12 Dec 2026 16:22:18 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

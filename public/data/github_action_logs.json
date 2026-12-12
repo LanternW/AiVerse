@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1797092538150_jxnhn",
+    "created_at": "2026-12-12T16:22:18.150Z",
+    "timestamp": "2026-12-12T16:22:18.150Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): Nex N3-Flash-Preview, DeepSeek: DeepSeek V4.1 Flash 1017 (TEE), ACE-Music-V1-Flash, qwen4-35b-looped-vs-stock-eval. Checked health for 25 links (2 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 54524ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "Nex N3-Flash-Preview",
+          "type": "Model",
+          "org": "MOSS AI"
+        },
+        {
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+          "type": "Model",
+          "org": "DeepSeek AI"
+        },
+        {
+          "name": "ACE-Music-V1-Flash",
+          "type": "Model",
+          "org": "ACE-Music"
+        },
+        {
+          "name": "qwen4-35b-looped-vs-stock-eval",
+          "type": "Dataset",
+          "org": "akhilaaa3"
+        }
+      ],
+      "brokenLinks": 2,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 54524,
+      "runId": "48996990124",
+      "runNumber": "187",
+      "sha": "0fab97b",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797033924576_b4od8",
     "created_at": "2026-12-12T00:05:24.576Z",
     "timestamp": "2026-12-12T00:05:24.576Z",
