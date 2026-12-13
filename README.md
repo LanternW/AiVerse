@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-13)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Kimi Linear 48B A3B Instruct** (`Model`), **Elorian: Glimpse** (`Model`), **magenta-realtime-3** (`Model`), **RSI-Exam-1.0** (`Dataset`) |
+| 📥 **Queued for Review** | **Solar Open 100B** (`Model`), **Reflection: Beam 1.0 501B A23B** (`Model`), **Inkling-2-Mini-Base** (`Model`), **europeana-newspaper-photographs** (`Dataset`) |
 | 🌟 **Tool of the Day** | **DeepSeek V4 Flash Vision** (DeepSeek AI) — [Explore](https://artificialanalysis.ai/models/deepseek-v4-flash-vision) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
 | 📜 **Top Daily Paper** | [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any ...](https://huggingface.co/papers/2612.09231) |
-| 🛡️ **Catalog Links Checked** | **25/25** operational |
-| 🕒 **Last Synchronized** | `Sun, 13 Dec 2026 06:43:11 GMT` |
+| 🛡️ **Catalog Links Checked** | **23/25** operational |
+| 🕒 **Last Synchronized** | `Sun, 13 Dec 2026 22:30:41 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

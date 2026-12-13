@@ -1,7 +1,18 @@
 {
-  "timestamp": "2026-12-13T06:42:33.800Z",
+  "timestamp": "2026-12-13T22:29:44.422Z",
   "checked": 25,
-  "healthy": 25,
-  "broken": 0,
-  "issues": []
+  "healthy": 23,
+  "broken": 2,
+  "issues": [
+    {
+      "name": "Canva AI",
+      "url": "https://www.canva.com/ai-image-generator",
+      "status": 403
+    },
+    {
+      "name": "ERNIE Bot",
+      "url": "https://yiyan.baidu.com",
+      "status": "Timeout"
+    }
+  ]
 }

@@ -1,5 +1,113 @@
 [
   {
+    "name": "europeana-newspaper-photographs",
+    "type": "Dataset",
+    "summary": "Europeana Historical Newspaper Photographs (1890–1946) 99,086 cropped historical photographs extracted from 49,075 newspaper pages across 211 European newspaper titles (1890–1946), sourced from six national and university libraries via Europeana Newspapers. Every source page carries Public Domain Mark 1.0 ( checked live against each issue's IIIF Presentation manifest during staging (for newly fetched pages) or from the Europeana… See the full description on the dataset page:.",
+    "task": "Computer Vision",
+    "license": "Open Data",
+    "year": 2026,
+    "org": "biglam",
+    "size": "100K<n<1M",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"biglam/europeana-newspaper-photographs\")",
+    "benchmarks": "Hugging Face Likes: 56, Downloads: 1,460",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/biglam/europeana-newspaper-photographs",
+    "citations": [
+      {
+        "text": "biglam/europeana-newspaper-photographs on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/biglam/europeana-newspaper-photographs"
+      }
+    ],
+    "description": "Europeana Historical Newspaper Photographs (1890–1946) 99,086 cropped historical photographs extracted from 49,075 newspaper pages across 211 European newspaper titles (1890–1946), sourced from six national and university libraries via Europeana Newspapers. Every source page carries Public Domain Mark 1.0 ( checked live against each issue's IIIF Presentation manifest during staging (for newly fetched pages) or from the Europeana… See the full description on the dataset page:.",
+    "created_at": "2026-12-13T22:29:44.113Z"
+  },
+  {
+    "name": "Inkling-2-Mini-Base",
+    "type": "Model",
+    "summary": "Open-weights Multimodal model developed by Thinking Machines.",
+    "task": "Multimodal",
+    "license": "Apache-2.0",
+    "year": 2026,
+    "org": "Thinking Machines",
+    "size": "Open Weights",
+    "architecture": "Thinking Machines image text to text architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"thinkingmachines/Inkling-2-Mini-Base\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"thinkingmachines/Inkling-2-Mini-Base\")",
+    "benchmarks": "Hugging Face Likes: 281, Downloads: 3,052",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+    "citations": [
+      {
+        "text": "thinkingmachines/Inkling-2-Mini-Base on Hugging Face",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+      }
+    ],
+    "description": "Open-weights Multimodal model developed by Thinking Machines.",
+    "created_at": "2026-12-13T22:29:44.113Z"
+  },
+  {
+    "name": "Reflection: Beam 1.0 501B A23B",
+    "type": "Model",
+    "summary": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows.",
+    "task": "AI Coding",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Reflection AI",
+    "size": "1049k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"reflection/beam-1.0-501b-a23b\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+    "citations": [
+      {
+        "text": "Reflection: Beam 1.0 501B A23B on OpenRouter",
+        "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b"
+      }
+    ],
+    "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows.",
+    "created_at": "2026-12-13T22:29:44.113Z"
+  },
+  {
+    "name": "Solar Open 100B",
+    "type": "Model",
+    "summary": "Frontier Research model by Upstage benchmarked on Artificial Analysis and a verified 128k Context window.",
+    "task": "Research",
+    "license": "Open Weights",
+    "year": 2026,
+    "org": "Upstage",
+    "size": "128k Context · Open Model",
+    "architecture": "Open-weights frontier neural architecture developed by Upstage, featuring native 128k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/solar-open-100b",
+    "benchmarks": "Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/solar-open-100b",
+    "citations": [
+      {
+        "text": "Solar Open 100B on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/solar-open-100b"
+      },
+      {
+        "text": "Solar Open 100B Inference Providers",
+        "url": "https://artificialanalysis.ai/models/solar-open-100b/providers"
+      }
+    ],
+    "description": "Frontier Research model by Upstage benchmarked on Artificial Analysis and a verified 128k Context window.",
+    "created_at": "2026-12-13T22:29:44.113Z"
+  },
+  {
     "name": "RSI-Exam-1.0",
     "type": "Dataset",
     "summary": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research Can frontier AI agents recursively improve their own research methods, and do the gains generalize to unseen inputs? Overview RSI-Exam 1.0 is a benchmark of 80 executable research tasks, contributed by more than 130 domain experts from 50 institutions. To improve itself, a system must first be able to improve a method that it has developed, and RSI-Exam measures… See the full description on the dataset page:.",
