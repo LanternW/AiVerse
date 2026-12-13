@@ -1,18 +1,7 @@
 {
-  "timestamp": "2026-12-12T16:21:25.031Z",
+  "timestamp": "2026-12-13T06:42:33.800Z",
   "checked": 25,
-  "healthy": 23,
-  "broken": 2,
-  "issues": [
-    {
-      "name": "UltraFeedback",
-      "url": "https://huggingface.co/datasets/argilla/ultrafeedback",
-      "status": 401
-    },
-    {
-      "name": "Quizlet AI",
-      "url": "https://quizlet.com/features/quizlet-ai",
-      "status": 403
-    }
-  ]
+  "healthy": 25,
+  "broken": 0,
+  "issues": []
 }

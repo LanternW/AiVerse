@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T16:21:24.869Z",
+  "timestamp": "2026-12-13T06:42:33.472Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 8801,
+      "likes": 8975,
       "downloads": 269386,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -67,7 +67,7 @@
     {
       "id": "ideogram-ai/Ideogram-4.6-dev",
       "author": "ideogram-ai",
-      "likes": 883,
+      "likes": 922,
       "downloads": 5285,
       "pipeline_tag": "image-to-image",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
@@ -76,19 +76,19 @@
     {
       "id": "CohereLabs/cohere-transcribe-2.0",
       "author": "Cohere",
-      "likes": 898,
+      "likes": 916,
       "downloads": 23495,
       "pipeline_tag": "automatic-speech-recognition",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "source": "Hugging Face"
     },
     {
-      "id": "baidu/Unlimited-SVG",
-      "author": "Baidu",
-      "likes": 3185,
-      "downloads": 38963,
-      "pipeline_tag": "image-text-to-text",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "id": "Nanbeige/Nanbeige4.3-3B",
+      "author": "Nanbeige",
+      "likes": 1208,
+      "downloads": 8899,
+      "pipeline_tag": "text-generation",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "source": "Hugging Face"
     }
   ],
@@ -112,7 +112,7 @@
     {
       "title": "Preserving Task Principles in Recursive Self-Play",
       "summary": "Retention-Guided Self-Play improves language models' task performance and adherence to reasoning principles by generating and validating tasks while constraining updates with retained references.",
-      "upvotes": 1,
+      "upvotes": 2,
       "arxiv_id": "2612.14114",
       "url": "https://huggingface.co/papers/2612.14114",
       "githubRepo": "https://github.com/yurunsheng1/RGSP"
@@ -128,7 +128,7 @@
     {
       "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
       "summary": "Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models.",
-      "upvotes": 27,
+      "upvotes": 29,
       "arxiv_id": "2611.38678",
       "url": "https://huggingface.co/papers/2611.38678",
       "githubRepo": null

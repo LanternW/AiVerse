@@ -1,8 +1,8 @@
-# ⚡ AiVerse AI Radar (2026-12-12)
+# ⚡ AiVerse AI Radar (2026-12-13)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Sat, 12 Dec 2026 16:22:18 GMT`*
+*Last Synchronized: `Sun, 13 Dec 2026 06:43:11 GMT`*
 
 ---
 
@@ -10,44 +10,44 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Nex N3-Flash-Preview** (`Model` • *MOSS AI*)
-> Frontier Research model by MOSS AI benchmarked on Artificial Analysis with an Intelligence Index of 30.3 and a verified 1049k Context window.
+### **Kimi Linear 48B A3B Instruct** (`Model` • *Moonshot AI*)
+> Frontier NLP model by Moonshot AI benchmarked on Artificial Analysis and a verified 1000k Context window.
 
-- 🏷️ **Domain & License**: `Research` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Intelligence Index: 30.3, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/nex-n3-flash-preview](https://artificialanalysis.ai/models/nex-n3-flash-preview)
+- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/kimi-linear-48b-a3b-instruct](https://artificialanalysis.ai/models/kimi-linear-48b-a3b-instruct)
 
-### **DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)** (`Model` • *DeepSeek AI*)
-> DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the deepseek-flash API model name.
+### **Elorian: Glimpse** (`Model` • *elorian*)
+> Glimpse is a multimodal visual reasoning model from Elorian, built for visual understanding and complex visual reasoning in the physical world.
 
-- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee)
+- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 262k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/elorian/glimpse](https://openrouter.ai/elorian/glimpse)
 
-### **ACE-Music-V1-Flash** (`Model` • *ACE-Music*)
-> Open-weights Audio model developed by ACE-Music.
+### **magenta-realtime-3** (`Model` • *Google DeepMind*)
+> Open-weights Audio model developed by Google DeepMind.
 
-- 🏷️ **Domain & License**: `Audio` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 363, Downloads: 1,251`
-- 🔗 **Resource Link**: [https://huggingface.co/ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)
+- 🏷️ **Domain & License**: `Audio` • `CC-BY-4.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 403, Downloads: 12,992`
+- 🔗 **Resource Link**: [https://huggingface.co/google/magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3)
 
-### **qwen4-35b-looped-vs-stock-eval** (`Dataset` • *akhilaaa3*)
-> Qwen4-35B-A3B: Stock (T=1) vs Looped (T=3) Paired evaluation of Qwen4-35B-A3B-FP8 (T=1) vs Looped-Qwen4-35B-A3B (T=3, LoopCD off) across 475 evaluations per arm (950 traces). Results Suite Stock T=1 Looped T=3 Delta Paired (+W / -L, p) Mean Tokens Speed AIME 2024 (avg@5, n=150) 89.33% (134/150) 89.33% (134/150) 0.00 pp +5 / -5 (p = 1.00) 7,368 -> 7,596 2.06x slower AIME 2025 (avg@5, n=150) 89.33% (134/150) 85.33% (128/150) -4.00 pp +4 / -10 (p =… See the full description on the dataset page:.
+### **RSI-Exam-1.0** (`Dataset` • *RSI-Exam*)
+> RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research Can frontier AI agents recursively improve their own research methods, and do the gains generalize to unseen inputs? Overview RSI-Exam 1.0 is a benchmark of 80 executable research tasks, contributed by more than 130 domain experts from 50 institutions. To improve itself, a system must first be able to improve a method that it has developed, and RSI-Exam measures… See the full description on the dataset page:.
 
-- 🏷️ **Domain & License**: `AI Coding` • `MIT` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 258, Downloads: 7,604`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/akhilaaa3/qwen4-35b-looped-vs-stock-eval](https://huggingface.co/datasets/akhilaaa3/qwen4-35b-looped-vs-stock-eval)
+- 🏷️ **Domain & License**: `NLP` • `MIT` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 150, Downloads: 1,979`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0](https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **DeepSeek Chat** (`AI` • *DeepSeek AI*)
-> An intelligent AI assistant by DeepSeek, highly capable in coding, math, and logical reasoning, powered by efficient open-weight models.
+### **DeepSeek V4 Flash Vision** (`Model` • *DeepSeek AI*)
+> DeepSeek AI's frontier multimodal model featured on the Artificial Analysis leaderboard with an Intelligence Index of N/A, Briefcase Elo of 1420, and a massive 1M context window.
 
-- 🏛️ **Architecture**: Web Application / Conversational Agent (Powered by DeepSeek-V2 / DeepSeek Coder)
-- ⚡ **Benchmarks**: `N/A`
-- 🏷️ **Domain & License**: `NLP` • `Proprietary / DeepSeek License` (Released: 2023)
-- 🔗 **Resource Link**: [https://chat.deepseek.com](https://chat.deepseek.com)
+- 🏛️ **Architecture**: Proprietary frontier neural architecture developed by DeepSeek AI, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (40 tok/s).
+- ⚡ **Benchmarks**: `Briefcase Elo: 1420, AutomationBench: 47%, TerminalBench 4: 12%, HLE Diamond: 21%, Speed: 40 tok/s, Context Window: 1M`
+- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (Released: 2026)
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/deepseek-v4-flash-vision](https://artificialanalysis.ai/models/deepseek-v4-flash-vision)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -61,10 +61,10 @@
 | **GPT-6.3 Astra** | `OpenRouter` | OpenAI (Cloud Model API) | ❤️ 120 · 📥 1,050,000 | [View](https://openrouter.ai/openai/gpt-6.3-astra) |
 | **Nano Banana 3** | `OpenRouter` | Google DeepMind (Cloud Model API) | ❤️ 120 · 📥 131,072 | [View](https://openrouter.ai/google/gemini-nano-banana-3) |
 | **Qwen4 35B A3B** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 8,801 · 📥 269,386 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **ideogram-ai/Ideogram-4.6-dev** | `Hugging Face` | ideogram-ai (image-to-image) | ❤️ 883 · 📥 5,285 | [View](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
-| **CohereLabs/cohere-transcribe-2.0** | `Hugging Face` | Cohere (automatic-speech-recognition) | ❤️ 898 · 📥 23,495 | [View](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
-| **baidu/Unlimited-SVG** | `Hugging Face` | Baidu (image-text-to-text) | ❤️ 3,185 · 📥 38,963 | [View](https://huggingface.co/baidu/Unlimited-SVG) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 8,975 · 📥 269,386 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **ideogram-ai/Ideogram-4.6-dev** | `Hugging Face` | ideogram-ai (image-to-image) | ❤️ 922 · 📥 5,285 | [View](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
+| **CohereLabs/cohere-transcribe-2.0** | `Hugging Face` | Cohere (automatic-speech-recognition) | ❤️ 916 · 📥 23,495 | [View](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
+| **Nanbeige/Nanbeige4.3-3B** | `Hugging Face` | Nanbeige (text-generation) | ❤️ 1,208 · 📥 8,899 | [View](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) |
 
 
 ---
@@ -76,9 +76,9 @@
 | :--- | :--- | :--- | :--- |
 | **OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling** | 👍 0 | The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move ... | [Read](https://huggingface.co/papers/2612.09231) |
 | **EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization** | 👍 2 | EffiMem reduces the cost of long-horizon multimodal agents by jointly optimizing compressed visual memory fidelity and cache-aware execution while preserving task performance. | [Read](https://huggingface.co/papers/2612.08451) |
-| **Preserving Task Principles in Recursive Self-Play** | 👍 1 | Retention-Guided Self-Play improves language models' task performance and adherence to reasoning principles by generating and validating tasks while constraining updates with retained references. | [Read](https://huggingface.co/papers/2612.14114) |
+| **Preserving Task Principles in Recursive Self-Play** | 👍 2 | Retention-Guided Self-Play improves language models' task performance and adherence to reasoning principles by generating and validating tasks while constraining updates with retained references. | [Read](https://huggingface.co/papers/2612.14114) |
 | **Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead** | 👍 5 | Arrow of Time evaluation in video and world models is sensitive to asymmetric video codec artifacts, indicating that apparent temporal understanding can stem from codec shortcuts. | [Read](https://huggingface.co/papers/2612.17284) |
-| **Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation** | 👍 27 | Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models. | [Read](https://huggingface.co/papers/2611.38678) |
+| **Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation** | 👍 29 | Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models. | [Read](https://huggingface.co/papers/2611.38678) |
 
 
 ---
@@ -91,7 +91,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `23/25` healthy verified (`2` flagged / timed out)
+- **Sample Link Health Check**: `25/25` healthy verified (`0` flagged / timed out)
 - **Dependency Security**: `43` advisories flagged across `578` dependencies (`2` critical, `27` high)
 
 ---

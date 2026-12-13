@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-12)
+### ⚡ AiVerse AI Radar (2026-12-13)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Nex N3-Flash-Preview** (`Model`), **DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)** (`Model`), **ACE-Music-V1-Flash** (`Model`), **qwen4-35b-looped-vs-stock-eval** (`Dataset`) |
-| 🌟 **Tool of the Day** | **DeepSeek Chat** (DeepSeek AI) — [Explore](https://chat.deepseek.com) |
+| 📥 **Queued for Review** | **Kimi Linear 48B A3B Instruct** (`Model`), **Elorian: Glimpse** (`Model`), **magenta-realtime-3** (`Model`), **RSI-Exam-1.0** (`Dataset`) |
+| 🌟 **Tool of the Day** | **DeepSeek V4 Flash Vision** (DeepSeek AI) — [Explore](https://artificialanalysis.ai/models/deepseek-v4-flash-vision) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
 | 📜 **Top Daily Paper** | [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any ...](https://huggingface.co/papers/2612.09231) |
-| 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Sat, 12 Dec 2026 16:22:18 GMT` |
+| 🛡️ **Catalog Links Checked** | **25/25** operational |
+| 🕒 **Last Synchronized** | `Sun, 13 Dec 2026 06:43:11 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

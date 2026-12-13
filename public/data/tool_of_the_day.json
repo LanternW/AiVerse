@@ -1,27 +1,31 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "tool": {
-    "name": "DeepSeek Chat",
+    "name": "DeepSeek V4 Flash Vision",
     "org": "DeepSeek AI",
-    "type": "AI",
-    "task": "NLP",
-    "license": "Proprietary / DeepSeek License",
-    "year": 2023,
-    "size": "N/A",
-    "summary": "An intelligent AI assistant by DeepSeek, highly capable in coding, math, and logical reasoning, powered by efficient open-weight models.",
-    "architecture": "Web Application / Conversational Agent (Powered by DeepSeek-V2 / DeepSeek Coder)",
-    "usage": "Visit chat.deepseek.com to interact.",
-    "benchmarks": "N/A",
-    "limitations": "May struggle with some niche topics compared to ChatGPT or Claude.",
-    "url": "https://chat.deepseek.com",
+    "type": "Model",
+    "task": "Multimodal",
+    "license": "Proprietary",
+    "year": 2026,
+    "size": "1M Context · Proprietary Model",
+    "summary": "DeepSeek AI's frontier multimodal model featured on the Artificial Analysis leaderboard with an Intelligence Index of N/A, Briefcase Elo of 1420, and a massive 1M context window.",
+    "architecture": "Proprietary frontier neural architecture developed by DeepSeek AI, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (40 tok/s).",
+    "usage": "import requests\r\n\r\nresponse = requests.post(\r\n  \"https://api.deepseekai.com/v1/chat/completions\",\r\n  json={\"model\": \"deepseek-v4-flash-vision-max\", \"messages\": [{\"role\": \"user\", \"content\": \"Benchmark query\"}]}\r\n)",
+    "benchmarks": "Briefcase Elo: 1420, AutomationBench: 47%, TerminalBench 4: 12%, HLE Diamond: 21%, Speed: 40 tok/s, Context Window: 1M",
+    "limitations": "Proprietary cloud API access via DeepSeek AI developer platform; subject to API rate limits and token pricing ($1.32/M in, $0.01/M out).",
+    "url": "https://artificialanalysis.ai/models/deepseek-v4-flash-vision",
     "citations": [
       {
-        "url": "https://chat.deepseek.com",
-        "text": "DeepSeek Chat"
+        "url": "https://artificialanalysis.ai/models/deepseek-v4-flash-vision",
+        "text": "DeepSeek V4 Flash Vision (max) on Artificial Analysis Benchmark"
+      },
+      {
+        "url": "https://artificialanalysis.ai/models/deepseek-v4-flash-vision/providers",
+        "text": "DeepSeek V4 Flash Vision (max) Inference Providers"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "An intelligent AI assistant by DeepSeek, highly capable in coding, math, and logical reasoning, powered by efficient open-weight models."
+    "description": "DeepSeek AI's frontier multimodal model featured on the Artificial Analysis leaderboard with an Intelligence Index of N/A, Briefcase Elo of 1420, and a massive 1M context window."
   }
 }
