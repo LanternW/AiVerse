@@ -1,8 +1,8 @@
-# ⚡ AiVerse AI Radar (2026-12-13)
+# ⚡ AiVerse AI Radar (2026-12-14)
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Sun, 13 Dec 2026 22:30:41 GMT`*
+*Last Synchronized: `Mon, 14 Dec 2026 11:57:57 GMT`*
 
 ---
 
@@ -10,44 +10,44 @@
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Solar Open 100B** (`Model` • *Upstage*)
-> Frontier Research model by Upstage benchmarked on Artificial Analysis and a verified 128k Context window.
-
-- 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Context Window: 128k Context, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/solar-open-100b](https://artificialanalysis.ai/models/solar-open-100b)
-
-### **Reflection: Beam 1.0 501B A23B** (`Model` • *Reflection AI*)
-> Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows.
+### **GPT-5.3 Codex** (`Model` • *OpenAI*)
+> Frontier AI Coding model by OpenAI benchmarked on Artificial Analysis and a verified 400k Context window.
 
 - 🏷️ **Domain & License**: `AI Coding` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/reflection/beam-1.0-501b-a23b](https://openrouter.ai/reflection/beam-1.0-501b-a23b)
+- ⚡ **Metrics**: `Context Window: 400k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/gpt-5-3-codex](https://artificialanalysis.ai/models/gpt-5-3-codex)
 
-### **Inkling-2-Mini-Base** (`Model` • *Thinking Machines*)
-> Open-weights Multimodal model developed by Thinking Machines.
+### **PrismML: Ternary Bonsai 2 9B** (`Model` • *prism-ml*)
+> Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use.
+
+- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 262k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/prism-ml/ternary-bonsai-2-9b](https://openrouter.ai/prism-ml/ternary-bonsai-2-9b)
+
+### **clef-2** (`Model` • *Cloudflare*)
+> Open-weights Multimodal model developed by Cloudflare.
 
 - 🏷️ **Domain & License**: `Multimodal` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 281, Downloads: 3,052`
-- 🔗 **Resource Link**: [https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base)
+- ⚡ **Metrics**: `Hugging Face Likes: 264, Downloads: 853`
+- 🔗 **Resource Link**: [https://huggingface.co/Cloudflare/clef-2](https://huggingface.co/Cloudflare/clef-2)
 
-### **europeana-newspaper-photographs** (`Dataset` • *biglam*)
-> Europeana Historical Newspaper Photographs (1890–1946) 99,086 cropped historical photographs extracted from 49,075 newspaper pages across 211 European newspaper titles (1890–1946), sourced from six national and university libraries via Europeana Newspapers. Every source page carries Public Domain Mark 1.0 ( checked live against each issue's IIIF Presentation manifest during staging (for newly fetched pages) or from the Europeana… See the full description on the dataset page:.
+### **Dayhoff** (`Dataset` • *Microsoft*)
+> NLP dataset curated by Microsoft for benchmarking and foundation model training.
 
-- 🏷️ **Domain & License**: `Computer Vision` • `Open Data` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 56, Downloads: 1,460`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/biglam/europeana-newspaper-photographs](https://huggingface.co/datasets/biglam/europeana-newspaper-photographs)
+- 🏷️ **Domain & License**: `NLP` • `Open Data` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 89, Downloads: 3,640`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/microsoft/Dayhoff](https://huggingface.co/datasets/microsoft/Dayhoff)
 
 ---
 
 ## 🌟 Featured AI Tool of the Day
-### **DeepSeek V4 Flash Vision** (`Model` • *DeepSeek AI*)
-> DeepSeek AI's frontier multimodal model featured on the Artificial Analysis leaderboard with an Intelligence Index of N/A, Briefcase Elo of 1420, and a massive 1M context window.
+### **DeepSeek-V4.1-Flash-1017** (`Model` • *DeepSeek AI*)
+> DeepSeek AI's frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 32, Briefcase Elo of 1570, and a massive 1M context window.
 
-- 🏛️ **Architecture**: Proprietary frontier neural architecture developed by DeepSeek AI, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (40 tok/s).
-- ⚡ **Benchmarks**: `Briefcase Elo: 1420, AutomationBench: 47%, TerminalBench 4: 12%, HLE Diamond: 21%, Speed: 40 tok/s, Context Window: 1M`
-- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (Released: 2026)
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/deepseek-v4-flash-vision](https://artificialanalysis.ai/models/deepseek-v4-flash-vision)
+- 🏛️ **Architecture**: DeepSeek image text to text architecture with community-tuned weights.
+- ⚡ **Benchmarks**: `Intelligence Index: 32, Briefcase Elo: 1570, Accuracy: 40%, Non-Hallucination: 36%, FrontierCode: 28%, AutomationBench: 67%, TerminalBench 4: 34%, HLE Diamond: 25%, Speed: 175 tok/s, Context Window: 1M`
+- 🏷️ **Domain & License**: `Multimodal` • `MIT` (Released: 2026)
+- 🔗 **Resource Link**: [https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)
 
 ---
 ## 🔥 Multi-Platform AI Model Radar
@@ -61,10 +61,10 @@
 | **GPT-6.3 Astra** | `OpenRouter` | OpenAI (Cloud Model API) | ❤️ 120 · 📥 1,050,000 | [View](https://openrouter.ai/openai/gpt-6.3-astra) |
 | **Nano Banana 3** | `OpenRouter` | Google DeepMind (Cloud Model API) | ❤️ 120 · 📥 131,072 | [View](https://openrouter.ai/google/gemini-nano-banana-3) |
 | **Qwen4 35B A3B** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/qwen/qwen4-35b-a3b) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 9,243 · 📥 290,818 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **ideogram-ai/Ideogram-4.6-dev** | `Hugging Face` | ideogram-ai (image-to-image) | ❤️ 1,000 · 📥 6,432 | [View](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
-| **CohereLabs/cohere-transcribe-2.0** | `Hugging Face` | Cohere (automatic-speech-recognition) | ❤️ 956 · 📥 26,424 | [View](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
-| **Nanbeige/Nanbeige4.3-3B** | `Hugging Face` | Nanbeige (text-generation) | ❤️ 1,333 · 📥 10,420 | [View](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 9,442 · 📥 290,818 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **ideogram-ai/Ideogram-4.6-dev** | `Hugging Face` | ideogram-ai (image-to-image) | ❤️ 1,045 · 📥 6,432 | [View](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
+| **CohereLabs/cohere-transcribe-2.0** | `Hugging Face` | Cohere (automatic-speech-recognition) | ❤️ 988 · 📥 26,424 | [View](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) |
+| **Nanbeige/Nanbeige4.3-3B** | `Hugging Face` | Nanbeige (text-generation) | ❤️ 1,496 · 📥 10,420 | [View](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) |
 
 
 ---
@@ -74,11 +74,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling** | 👍 2 | The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move ... | [Read](https://huggingface.co/papers/2612.09231) |
-| **EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization** | 👍 4 | EffiMem reduces the cost of long-horizon multimodal agents by jointly optimizing compressed visual memory fidelity and cache-aware execution while preserving task performance. | [Read](https://huggingface.co/papers/2612.08451) |
-| **Preserving Task Principles in Recursive Self-Play** | 👍 4 | Retention-Guided Self-Play improves language models' task performance and adherence to reasoning principles by generating and validating tasks while constraining updates with retained references. | [Read](https://huggingface.co/papers/2612.14114) |
-| **Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead** | 👍 5 | Arrow of Time evaluation in video and world models is sensitive to asymmetric video codec artifacts, indicating that apparent temporal understanding can stem from codec shortcuts. | [Read](https://huggingface.co/papers/2612.17284) |
-| **Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation** | 👍 31 | Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models. | [Read](https://huggingface.co/papers/2611.38678) |
+| **Async Attention** | 👍 0 | Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asy... | [Read](https://huggingface.co/papers/2612.13771) |
+| **MAGE: Metric Agentic Geometry Estimation using Accidental Rulers** | 👍 2 | An agentic pipeline uses objects with known physical dimensions in images and videos as scale references to curate a large metric depth dataset and train a monocular metric depth model that reduces error on diverse indoor and outdoor benchmarks. | [Read](https://huggingface.co/papers/2612.17342) |
+| **Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams** | 👍 1 | We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image whi... | [Read](https://huggingface.co/papers/2612.12697) |
+| **TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection** | 👍 1 | TRACER detects diverse image forgeries by jointly modeling fine-grained and logical deviations from real-image distributions, achieving strong generalization to unseen synthetic images and videos. | [Read](https://huggingface.co/papers/2612.18922) |
+| **LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems** | 👍 4 | While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage ove... | [Read](https://huggingface.co/papers/2612.03355) |
 
 
 ---

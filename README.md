@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-13)
+### ⚡ AiVerse AI Radar (2026-12-14)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Solar Open 100B** (`Model`), **Reflection: Beam 1.0 501B A23B** (`Model`), **Inkling-2-Mini-Base** (`Model`), **europeana-newspaper-photographs** (`Dataset`) |
-| 🌟 **Tool of the Day** | **DeepSeek V4 Flash Vision** (DeepSeek AI) — [Explore](https://artificialanalysis.ai/models/deepseek-v4-flash-vision) |
+| 📥 **Queued for Review** | **GPT-5.3 Codex** (`Model`), **PrismML: Ternary Bonsai 2 9B** (`Model`), **clef-2** (`Model`), **Dayhoff** (`Dataset`) |
+| 🌟 **Tool of the Day** | **DeepSeek-V4.1-Flash-1017** (DeepSeek AI) — [Explore](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any ...](https://huggingface.co/papers/2612.09231) |
+| 📜 **Top Daily Paper** | [Async Attention...](https://huggingface.co/papers/2612.13771) |
 | 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Sun, 13 Dec 2026 22:30:41 GMT` |
+| 🕒 **Last Synchronized** | `Mon, 14 Dec 2026 11:57:57 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

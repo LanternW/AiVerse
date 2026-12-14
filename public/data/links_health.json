@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-13T22:29:44.422Z",
+  "timestamp": "2026-12-14T11:57:18.188Z",
   "checked": 25,
   "healthy": 23,
   "broken": 2,
   "issues": [
     {
-      "name": "Canva AI",
-      "url": "https://www.canva.com/ai-image-generator",
+      "name": "Meta AI",
+      "url": "https://www.meta.ai",
       "status": 403
     },
     {
-      "name": "ERNIE Bot",
-      "url": "https://yiyan.baidu.com",
+      "name": "Copilot for Microsoft 365",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/copilot",
       "status": "Timeout"
     }
   ]

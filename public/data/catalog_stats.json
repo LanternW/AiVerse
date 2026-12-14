@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T22:29:44.133Z",
+  "timestamp": "2026-12-14T11:57:17.925Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,31 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "DeepSeek V4 Flash Vision",
+    "name": "DeepSeek-V4.1-Flash-1017",
     "org": "DeepSeek AI",
     "type": "Model",
     "task": "Multimodal",
-    "license": "Proprietary",
+    "license": "MIT",
     "year": 2026,
-    "size": "1M Context · Proprietary Model",
-    "summary": "DeepSeek AI's frontier multimodal model featured on the Artificial Analysis leaderboard with an Intelligence Index of N/A, Briefcase Elo of 1420, and a massive 1M context window.",
-    "architecture": "Proprietary frontier neural architecture developed by DeepSeek AI, featuring native 1M token window support, optimized reasoning chains, and low-latency inference throughput (40 tok/s).",
-    "usage": "import requests\r\n\r\nresponse = requests.post(\r\n  \"https://api.deepseekai.com/v1/chat/completions\",\r\n  json={\"model\": \"deepseek-v4-flash-vision-max\", \"messages\": [{\"role\": \"user\", \"content\": \"Benchmark query\"}]}\r\n)",
-    "benchmarks": "Briefcase Elo: 1420, AutomationBench: 47%, TerminalBench 4: 12%, HLE Diamond: 21%, Speed: 40 tok/s, Context Window: 1M",
-    "limitations": "Proprietary cloud API access via DeepSeek AI developer platform; subject to API rate limits and token pricing ($1.32/M in, $0.01/M out).",
-    "url": "https://artificialanalysis.ai/models/deepseek-v4-flash-vision",
+    "size": "Open Weights",
+    "summary": "DeepSeek AI's frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 32, Briefcase Elo of 1570, and a massive 1M context window.",
+    "architecture": "DeepSeek image text to text architecture with community-tuned weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash-1017\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash-1017\")",
+    "benchmarks": "Intelligence Index: 32, Briefcase Elo: 1570, Accuracy: 40%, Non-Hallucination: 36%, FrontierCode: 28%, AutomationBench: 67%, TerminalBench 4: 34%, HLE Diamond: 25%, Speed: 175 tok/s, Context Window: 1M",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "citations": [
       {
-        "url": "https://artificialanalysis.ai/models/deepseek-v4-flash-vision",
-        "text": "DeepSeek V4 Flash Vision (max) on Artificial Analysis Benchmark"
-      },
-      {
-        "url": "https://artificialanalysis.ai/models/deepseek-v4-flash-vision/providers",
-        "text": "DeepSeek V4 Flash Vision (max) Inference Providers"
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017 on Hugging Face"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "DeepSeek AI's frontier multimodal model featured on the Artificial Analysis leaderboard with an Intelligence Index of N/A, Briefcase Elo of 1420, and a massive 1M context window."
+    "description": "DeepSeek AI's frontier nlp model featured on the Artificial Analysis leaderboard with an Intelligence Index of 32, Briefcase Elo of 1570, and a massive 1M context window."
   }
 }
