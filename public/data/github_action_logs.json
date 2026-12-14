@@ -1,5 +1,26 @@
 [
   {
+    "id": "action_1797279002899_rwfwr",
+    "created_at": "2026-12-14T20:10:02.899Z",
+    "timestamp": "2026-12-14T20:10:02.899Z",
+    "workflow": "Leaderboard Sync",
+    "action": "LEADERBOARD_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "Leaderboard Sync completed: 301 benchmarked frontier models active",
+    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 475ms.",
+    "metadata": {
+      "totalModels": 301,
+      "durationMs": 475,
+      "targetFile": "src/data/leaderboardData.ts",
+      "runId": "49381179042",
+      "runNumber": "30",
+      "sha": "c1589eb",
+      "ref": "refs/heads/main",
+      "workflow": "Leaderboard Sync"
+    }
+  },
+  {
     "id": "action_1797249477888_wgym6",
     "created_at": "2026-12-14T11:57:57.888Z",
     "timestamp": "2026-12-14T11:57:57.888Z",
@@ -3969,25 +3990,6 @@
       "priceUpdates": 0,
       "durationMs": 689,
       "targetFile": "src/data/leaderboardData.ts",
-      "runId": "local-manual-run",
-      "runNumber": "1",
-      "sha": "local",
-      "ref": "local",
-      "workflow": "Leaderboard Sync"
-    }
-  },
-  {
-    "id": "action_1794737507812_y2k01",
-    "created_at": "2026-11-15T10:11:47.811Z",
-    "timestamp": "2026-11-15T10:11:47.811Z",
-    "workflow": "Leaderboard Sync",
-    "action": "LEADERBOARD_SYNC",
-    "status": "error",
-    "actor_email": "github-actions[bot]",
-    "summary": "Leaderboard Sync Failed: priceUpdates is not defined",
-    "details": "ReferenceError: priceUpdates is not defined\n    at main (file:///D:/Programming/AiVerse/scripts/sync_leaderboard.js:259:107)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)",
-    "metadata": {
-      "error": "priceUpdates is not defined",
       "runId": "local-manual-run",
       "runNumber": "1",
       "sha": "local",
