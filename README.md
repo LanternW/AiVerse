@@ -51,16 +51,16 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ## ⚡ AiVerse Daily AI Radar
 
 <!-- AI_RADAR:START -->
-### ⚡ AiVerse AI Radar (2026-12-14)
+### ⚡ AiVerse AI Radar (2026-12-15)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **GPT-5.3 Codex** (`Model`), **PrismML: Ternary Bonsai 2 9B** (`Model`), **clef-2** (`Model`), **Dayhoff** (`Dataset`) |
-| 🌟 **Tool of the Day** | **DeepSeek-V4.1-Flash-1017** (DeepSeek AI) — [Explore](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) |
+| 📥 **Queued for Review** | **LFM2.5-1.2B-Thinking** (`Model`), **DeepSeek: DeepSeek V4.1 Flash 1214** (`Model`), **Dexter-1-0.8B** (`Model`), **fable-5-coding-and-debugging-traces** (`Dataset`) |
+| 🌟 **Tool of the Day** | **DeepSeek-Coder** (DeepSeek AI) — [Explore](https://github.com/deepseek-ai/DeepSeek-Coder) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Async Attention...](https://huggingface.co/papers/2612.13771) |
+| 📜 **Top Daily Paper** | [ReWAM: A Unified Framework for Representation-Cent...](https://huggingface.co/papers/2612.22746) |
 | 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Mon, 14 Dec 2026 11:57:57 GMT` |
+| 🕒 **Last Synchronized** | `Tue, 15 Dec 2026 09:34:05 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

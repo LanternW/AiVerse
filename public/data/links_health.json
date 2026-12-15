@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-14T11:57:18.188Z",
+  "timestamp": "2026-12-15T09:33:13.488Z",
   "checked": 25,
   "healthy": 23,
   "broken": 2,
   "issues": [
     {
-      "name": "Meta AI",
-      "url": "https://www.meta.ai",
+      "name": "Claude",
+      "url": "https://claude.ai",
       "status": 403
     },
     {
-      "name": "Copilot for Microsoft 365",
-      "url": "https://www.microsoft.com/en-us/microsoft-365/copilot",
-      "status": "Timeout"
+      "name": "Google Gemini",
+      "url": "https://gemini.google.com",
+      "status": "Network Error"
     }
   ]
 }

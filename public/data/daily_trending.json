@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T11:57:17.929Z",
+  "timestamp": "2026-12-15T09:33:13.316Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,6 +29,15 @@
       "source": "Artificial Analysis"
     },
     {
+      "id": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "author": "DeepSeek AI",
+      "likes": 120,
+      "downloads": 1048576,
+      "pipeline_tag": "Cloud Model API",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "OpenRouter"
+    },
+    {
       "id": "GPT-6.3 Astra",
       "author": "OpenAI",
       "likes": 120,
@@ -47,19 +56,19 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Qwen4 35B A3B",
-      "author": "Alibaba (Qwen)",
-      "likes": 120,
-      "downloads": 1048576,
-      "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-      "source": "OpenRouter"
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "author": "DeepSeek AI",
+      "likes": 2446,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 9442,
-      "downloads": 290818,
+      "likes": 9721,
+      "downloads": 313071,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -67,71 +76,62 @@
     {
       "id": "ideogram-ai/Ideogram-4.6-dev",
       "author": "ideogram-ai",
-      "likes": 1045,
-      "downloads": 6432,
+      "likes": 1130,
+      "downloads": 7358,
       "pipeline_tag": "image-to-image",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "source": "Hugging Face"
     },
     {
-      "id": "CohereLabs/cohere-transcribe-2.0",
-      "author": "Cohere",
-      "likes": 988,
-      "downloads": 26424,
-      "pipeline_tag": "automatic-speech-recognition",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "source": "Hugging Face"
-    },
-    {
-      "id": "Nanbeige/Nanbeige4.3-3B",
-      "author": "Nanbeige",
-      "likes": 1496,
-      "downloads": 10420,
-      "pipeline_tag": "text-generation",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "author": "ACE-Music",
+      "likes": 764,
+      "downloads": 5367,
+      "pipeline_tag": "text-to-audio",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "Async Attention",
-      "summary": "Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asy...",
+      "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+      "summary": "ReWAM provides a unified framework for analyzing how diverse world representations influence autonomous driving planning, compares world-action interaction paradigms, and introduces a training strategy that improves planning while allowing fast action-only inference.",
+      "upvotes": 1,
+      "arxiv_id": "2612.22746",
+      "url": "https://huggingface.co/papers/2612.22746",
+      "githubRepo": "https://github.com/AFARI-Research/ReWAM"
+    },
+    {
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, ...",
+      "upvotes": 6,
+      "arxiv_id": "2612.21970",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "githubRepo": "https://github.com/facebookresearch/ArtRL"
+    },
+    {
+      "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+      "summary": "DIRECT trains a direct text-driven humanoid controller in motion space with a composite denoiser, removing separate tracking policies and enabling efficient, stable, text-aligned one-step generation and zero-shot tracking.",
+      "upvotes": 1,
+      "arxiv_id": "2612.22772",
+      "url": "https://huggingface.co/papers/2612.22772",
+      "githubRepo": "https://github.com/neu-3dvi/DIRECT"
+    },
+    {
+      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+      "summary": "TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlie...",
       "upvotes": 0,
-      "arxiv_id": "2612.13771",
-      "url": "https://huggingface.co/papers/2612.13771",
+      "arxiv_id": "2612.19103",
+      "url": "https://huggingface.co/papers/2612.19103",
       "githubRepo": null
     },
     {
-      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
-      "summary": "An agentic pipeline uses objects with known physical dimensions in images and videos as scale references to curate a large metric depth dataset and train a monocular metric depth model that reduces error on diverse indoor and outdoor benchmarks.",
-      "upvotes": 2,
-      "arxiv_id": "2612.17342",
-      "url": "https://huggingface.co/papers/2612.17342",
+      "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
+      "summary": "Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with the large model costs 4.6 times more ener...",
+      "upvotes": 1,
+      "arxiv_id": "2612.19911",
+      "url": "https://huggingface.co/papers/2612.19911",
       "githubRepo": null
-    },
-    {
-      "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
-      "summary": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image whi...",
-      "upvotes": 1,
-      "arxiv_id": "2612.12697",
-      "url": "https://huggingface.co/papers/2612.12697",
-      "githubRepo": "https://github.com/Soul-AILab/Loxi-Edit"
-    },
-    {
-      "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
-      "summary": "TRACER detects diverse image forgeries by jointly modeling fine-grained and logical deviations from real-image distributions, achieving strong generalization to unseen synthetic images and videos.",
-      "upvotes": 1,
-      "arxiv_id": "2612.18922",
-      "url": "https://huggingface.co/papers/2612.18922",
-      "githubRepo": "https://github.com/LangShiyun/TRACER"
-    },
-    {
-      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
-      "summary": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage ove...",
-      "upvotes": 4,
-      "arxiv_id": "2612.03355",
-      "url": "https://huggingface.co/papers/2612.03355",
-      "githubRepo": "https://github.com/timechess/LatentCommBench"
     }
   ],
   "sources": [
