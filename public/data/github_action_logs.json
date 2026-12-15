@@ -1,5 +1,26 @@
 [
   {
+    "id": "action_1797378959574_0ydju",
+    "created_at": "2026-12-15T23:55:59.574Z",
+    "timestamp": "2026-12-15T23:55:59.574Z",
+    "workflow": "Leaderboard Sync",
+    "action": "LEADERBOARD_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "Leaderboard Sync completed: 299 benchmarked frontier models active",
+    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 406ms.",
+    "metadata": {
+      "totalModels": 299,
+      "durationMs": 406,
+      "targetFile": "src/data/leaderboardData.ts",
+      "runId": "49678433293",
+      "runNumber": "31",
+      "sha": "08dc4de",
+      "ref": "refs/heads/main",
+      "workflow": "Leaderboard Sync"
+    }
+  },
+  {
     "id": "action_1797327245477_w2nj8",
     "created_at": "2026-12-15T09:34:05.477Z",
     "timestamp": "2026-12-15T09:34:05.477Z",
@@ -3970,56 +3991,6 @@
       "sha": "local",
       "ref": "local",
       "workflow": "Leaderboard Sync"
-    }
-  },
-  {
-    "id": "action_1794737586912_y2qn1",
-    "created_at": "2026-11-15T10:13:06.912Z",
-    "timestamp": "2026-11-15T10:13:06.912Z",
-    "workflow": "AI Radar & Ecosystem Sync",
-    "action": "AI_RADAR_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "AI Radar pulse executed: 474 entries audited, 5 new asset(s) queued",
-    "details": "Ingested 5 asset(s): Qwen3.5 Omni Plus, Google: Gemini 4 Hydrogen, Edge0-145B-NVFP4, Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer, laion-audio-xl. Checked health for 25 links (8 broken). Trending items fetched: undefined. Security score: 100%. Duration: 26907ms.",
-    "metadata": {
-      "totalCatalogEntries": 474,
-      "newlyIngestedCount": 5,
-      "newlyIngested": [
-        {
-          "name": "Qwen3.5 Omni Plus",
-          "type": "Model",
-          "org": "Alibaba"
-        },
-        {
-          "name": "Google: Gemini 4 Hydrogen",
-          "type": "Model",
-          "org": "google"
-        },
-        {
-          "name": "Edge0-145B-NVFP4",
-          "type": "Model",
-          "org": "Edge0"
-        },
-        {
-          "name": "Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-          "type": "Platform",
-          "org": "amisima"
-        },
-        {
-          "name": "laion-audio-xl",
-          "type": "Dataset",
-          "org": "laion"
-        }
-      ],
-      "brokenLinks": 8,
-      "securityScore": 100,
-      "durationMs": 26907,
-      "runId": "local-manual-run",
-      "runNumber": "1",
-      "sha": "local",
-      "ref": "local",
-      "workflow": "AI Radar & Ecosystem Sync"
     }
   }
 ]
