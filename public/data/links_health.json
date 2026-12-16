@@ -1,18 +1,7 @@
 {
-  "timestamp": "2026-12-15T09:33:13.488Z",
+  "timestamp": "2026-12-16T04:37:35.214Z",
   "checked": 25,
-  "healthy": 23,
-  "broken": 2,
-  "issues": [
-    {
-      "name": "Claude",
-      "url": "https://claude.ai",
-      "status": 403
-    },
-    {
-      "name": "Google Gemini",
-      "url": "https://gemini.google.com",
-      "status": "Network Error"
-    }
-  ]
+  "healthy": 25,
+  "broken": 0,
+  "issues": []
 }

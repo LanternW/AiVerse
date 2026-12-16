@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-16",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
+        "name": "Nemotron 3 Ultra 550B A55B",
+        "type": "Model",
+        "summary": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis with an Intelligence Index of 11.8 and a verified 262k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "NVIDIA",
+        "size": "262k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by NVIDIA, featuring native 262k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+        "benchmarks": "Context Window: 262k Context, Intelligence Index: 11.8, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b",
+        "citations": [
+          {
+            "text": "Nemotron 3 Ultra 550B A55B on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b"
+          },
+          {
+            "text": "Nemotron 3 Ultra 550B A55B Inference Providers",
+            "url": "https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b/providers"
+          }
+        ],
+        "description": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis with an Intelligence Index of 11.8 and a verified 262k Context window."
+      },
+      {
+        "name": "Lyria 4",
+        "type": "Model",
+        "summary": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API.",
+        "task": "NLP",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "Google DeepMind",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"google/lyria-4\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/google/lyria-4",
+        "citations": [
+          {
+            "text": "Lyria 4 on OpenRouter",
+            "url": "https://openrouter.ai/google/lyria-4"
+          }
+        ],
+        "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API."
+      },
+      {
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "type": "Model",
+        "summary": "Open-weights Multimodal model developed by DeepSeek AI.",
+        "task": "Multimodal",
+        "license": "MIT",
+        "year": 2026,
+        "org": "DeepSeek AI",
+        "size": "Open Weights",
+        "architecture": "DeepSeek AI image text to text architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash-1214\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-V4.1-Flash-1214\")",
+        "benchmarks": "Hugging Face Likes: 2,918, Downloads: 22,018",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "citations": [
+          {
+            "text": "deepseek-ai/DeepSeek-V4.1-Flash-1214 on Hugging Face",
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+          }
+        ],
+        "description": "Open-weights Multimodal model developed by DeepSeek AI."
+      },
+      {
+        "name": "CyberSecurity-1M",
+        "type": "Dataset",
+        "summary": "CyberSecurity-1M A large-scale, multi-source cybersecurity knowledge dataset containing 1.19M records across 16 categories, collected exclusively for academic, non-commercial research purposes. Last updated: 2026-05-27. Disclaimer: This dataset is provided for academic research only. All content is aggregated from publicly available sources. The views, opinions, and information expressed in the dataset content do not represent the views or positions of the research team. The… See the full description on the dataset page:.",
+        "task": "NLP",
+        "license": "Apache-2.0",
+        "year": 2026,
+        "org": "WhitzardAgent",
+        "size": "1K<n<10K",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"WhitzardAgent/CyberSecurity-1M\")",
+        "benchmarks": "Hugging Face Likes: 320, Downloads: 2,118",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-1M",
+        "citations": [
+          {
+            "text": "WhitzardAgent/CyberSecurity-1M on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-1M"
+          }
+        ],
+        "description": "CyberSecurity-1M A large-scale, multi-source cybersecurity knowledge dataset containing 1.19M records across 16 categories, collected exclusively for academic, non-commercial research purposes. Last updated: 2026-05-27. Disclaimer: This dataset is provided for academic research only. All content is aggregated from publicly available sources. The views, opinions, and information expressed in the dataset content do not represent the views or positions of the research team. The… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "status": "queued_in_review_list",
     "assets": [
@@ -7960,37 +8070,6 @@
         "popular": false,
         "approved": true,
         "description": "FineART: Fine-Grained Annotated Robotic Trajectory Dataset FineART is co-released by Scale AI and Hugging Face LeRobot. The data was collected and annotated by the Ph.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "Audio8-TTS-Realistic-0.6b",
-        "org": "Edge0",
-        "type": "Model",
-        "task": "Audio",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "0.6B params",
-        "summary": "Open-weights Audio model developed by Edge0.",
-        "architecture": "Edge0 text to speech architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"Edge0/Audio8-TTS-Realistic-0.6b\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"Edge0/Audio8-TTS-Realistic-0.6b\")",
-        "benchmarks": "Trending Score: 171, Likes: 174, Downloads: 2,755",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-0.6b",
-        "citations": [
-          {
-            "url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-0.6b",
-            "text": "Edge0/Audio8-TTS-Realistic-0.6b on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Audio model developed by Edge0.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

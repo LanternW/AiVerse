@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T09:33:13.316Z",
+  "timestamp": "2026-12-16T04:37:35.057Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -29,37 +29,37 @@
       "source": "Artificial Analysis"
     },
     {
-      "id": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "author": "DeepSeek AI",
+      "id": "Lyria 4",
+      "author": "Google DeepMind",
       "likes": 120,
       "downloads": 1048576,
       "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "url": "https://openrouter.ai/google/lyria-4",
       "source": "OpenRouter"
     },
     {
-      "id": "GPT-6.3 Astra",
-      "author": "OpenAI",
+      "id": "MagicPath: Juice 1",
+      "author": "juice",
       "likes": 120,
-      "downloads": 1050000,
+      "downloads": 32000,
       "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+      "url": "https://openrouter.ai/juice/juice-1",
       "source": "OpenRouter"
     },
     {
-      "id": "Nano Banana 3",
-      "author": "Google DeepMind",
+      "id": "Qwen3.8 Flash Next",
+      "author": "Alibaba (Qwen)",
       "likes": 120,
-      "downloads": 131072,
+      "downloads": 262144,
       "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+      "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
       "source": "OpenRouter"
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 2446,
-      "downloads": 0,
+      "likes": 2918,
+      "downloads": 22018,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 9721,
-      "downloads": 313071,
+      "likes": 9972,
+      "downloads": 331870,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -76,8 +76,8 @@
     {
       "id": "ideogram-ai/Ideogram-4.6-dev",
       "author": "ideogram-ai",
-      "likes": 1130,
-      "downloads": 7358,
+      "likes": 1227,
+      "downloads": 7989,
       "pipeline_tag": "image-to-image",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "source": "Hugging Face"
@@ -85,8 +85,8 @@
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 764,
-      "downloads": 5367,
+      "likes": 891,
+      "downloads": 6745,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "source": "Hugging Face"
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
-      "summary": "ReWAM provides a unified framework for analyzing how diverse world representations influence autonomous driving planning, compares world-action interaction paradigms, and introduces a training strategy that improves planning while allowing fast action-only inference.",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
       "upvotes": 1,
-      "arxiv_id": "2612.22746",
-      "url": "https://huggingface.co/papers/2612.22746",
-      "githubRepo": "https://github.com/AFARI-Research/ReWAM"
+      "arxiv_id": "2612.22951",
+      "url": "https://huggingface.co/papers/2612.22951",
+      "githubRepo": "https://github.com/TencentARC/JiT-World"
     },
     {
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, ...",
-      "upvotes": 6,
-      "arxiv_id": "2612.21970",
-      "url": "https://huggingface.co/papers/2612.21970",
-      "githubRepo": "https://github.com/facebookresearch/ArtRL"
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "summary": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization.",
+      "upvotes": 2,
+      "arxiv_id": "2612.13532",
+      "url": "https://huggingface.co/papers/2612.13532",
+      "githubRepo": "https://github.com/bl9cksheep/touch-in-the-loop-code"
     },
     {
-      "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
-      "summary": "DIRECT trains a direct text-driven humanoid controller in motion space with a composite denoiser, removing separate tracking policies and enabling efficient, stable, text-aligned one-step generation and zero-shot tracking.",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, ex...",
+      "upvotes": 4,
+      "arxiv_id": "2612.24800",
+      "url": "https://huggingface.co/papers/2612.24800",
+      "githubRepo": "https://github.com/InternLM/Sage-Evolve"
+    },
+    {
+      "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+      "summary": "Delta-Softmax Attention uses thresholded cosine erasure and page-aligned positional mechanisms to enable efficient long-context memory removal, improved test-time scaling, and frozen-model adaptation with minimal added parameters.",
+      "upvotes": 2,
+      "arxiv_id": "2612.20844",
+      "url": "https://huggingface.co/papers/2612.20844",
+      "githubRepo": "https://github.com/pgg3/delta-softmax"
+    },
+    {
+      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+      "summary": "I-WAM explicitly supervises interaction tokens from a single human video to train a world action model that predicts robot dynamics and closed-loop actions, enabling in-context robot imitation without test-time weight updates.",
       "upvotes": 1,
-      "arxiv_id": "2612.22772",
-      "url": "https://huggingface.co/papers/2612.22772",
-      "githubRepo": "https://github.com/neu-3dvi/DIRECT"
-    },
-    {
-      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
-      "summary": "TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlie...",
-      "upvotes": 0,
-      "arxiv_id": "2612.19103",
-      "url": "https://huggingface.co/papers/2612.19103",
-      "githubRepo": null
-    },
-    {
-      "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
-      "summary": "Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with the large model costs 4.6 times more ener...",
-      "upvotes": 1,
-      "arxiv_id": "2612.19911",
-      "url": "https://huggingface.co/papers/2612.19911",
-      "githubRepo": null
+      "arxiv_id": "2612.21000",
+      "url": "https://huggingface.co/papers/2612.21000",
+      "githubRepo": "https://github.com/primorLee/I-WAM"
     }
   ],
   "sources": [
