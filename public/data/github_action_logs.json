@@ -1,5 +1,58 @@
 [
   {
+    "id": "action_1797435938381_be8e4",
+    "created_at": "2026-12-16T15:45:38.381Z",
+    "timestamp": "2026-12-16T15:45:38.381Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 5 new asset(s) queued",
+    "details": "Ingested 5 asset(s): LongCat 2.0, MagicPath: Juice 1, Bilge-9B-base, Hunyuan3D-2.1, PD12M. Checked health for 25 links (3 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 62483ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 5,
+      "newlyIngested": [
+        {
+          "name": "LongCat 2.0",
+          "type": "Model",
+          "org": "Meituan (LongCat)"
+        },
+        {
+          "name": "MagicPath: Juice 1",
+          "type": "Model",
+          "org": "juice"
+        },
+        {
+          "name": "Bilge-9B-base",
+          "type": "Model",
+          "org": "BILGEM-AI"
+        },
+        {
+          "name": "Hunyuan3D-2.1",
+          "type": "Platform",
+          "org": "Tencent"
+        },
+        {
+          "name": "PD12M",
+          "type": "Dataset",
+          "org": "Spawning"
+        }
+      ],
+      "brokenLinks": 3,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 62483,
+      "runId": "49836629470",
+      "runNumber": "193",
+      "sha": "c43f74c",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797433102600_78nuk",
     "created_at": "2026-12-16T14:58:22.600Z",
     "timestamp": "2026-12-16T14:58:22.600Z",
@@ -3969,49 +4022,6 @@
       "runId": "43786737495",
       "runNumber": "125",
       "sha": "e8f4579",
-      "ref": "refs/heads/main",
-      "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1794771118708_84g2r",
-    "created_at": "2026-11-15T19:31:58.708Z",
-    "timestamp": "2026-11-15T19:31:58.708Z",
-    "workflow": "AI Radar & Ecosystem Sync",
-    "action": "AI_RADAR_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "AI Radar pulse executed: 474 entries audited, 3 new asset(s) queued",
-    "details": "Ingested 3 asset(s): JT-35B-Flash, inclusionAI: Ling 3.2 Flash (free), MiniMax-H3-Image-GGUF. Checked health for 25 links (4 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 47836ms.",
-    "metadata": {
-      "totalCatalogEntries": 474,
-      "newlyIngestedCount": 3,
-      "newlyIngested": [
-        {
-          "name": "JT-35B-Flash",
-          "type": "Model",
-          "org": "China Mobile"
-        },
-        {
-          "name": "inclusionAI: Ling 3.2 Flash (free)",
-          "type": "Model",
-          "org": "inclusionai"
-        },
-        {
-          "name": "MiniMax-H3-Image-GGUF",
-          "type": "Model",
-          "org": "Abiray"
-        }
-      ],
-      "brokenLinks": 4,
-      "trendingModels": 10,
-      "trendingPapers": 5,
-      "trendingCount": 15,
-      "securityScore": 100,
-      "durationMs": 47836,
-      "runId": "43752855068",
-      "runNumber": "124",
-      "sha": "4e6b172",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
     }

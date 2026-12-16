@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T04:37:35.057Z",
+  "timestamp": "2026-12-16T15:44:37.294Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,8 +58,8 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 2918,
-      "downloads": 22018,
+      "likes": 3118,
+      "downloads": 44508,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face"
@@ -67,8 +67,8 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 9972,
-      "downloads": 331870,
+      "likes": 10074,
+      "downloads": 355962,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
@@ -76,8 +76,8 @@
     {
       "id": "ideogram-ai/Ideogram-4.6-dev",
       "author": "ideogram-ai",
-      "likes": 1227,
-      "downloads": 7989,
+      "likes": 1262,
+      "downloads": 8624,
       "pipeline_tag": "image-to-image",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "source": "Hugging Face"
@@ -85,8 +85,8 @@
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 891,
-      "downloads": 6745,
+      "likes": 931,
+      "downloads": 7849,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "source": "Hugging Face"
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
-      "upvotes": 1,
-      "arxiv_id": "2612.22951",
-      "url": "https://huggingface.co/papers/2612.22951",
-      "githubRepo": "https://github.com/TencentARC/JiT-World"
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "summary": "A roofline-based estimator with learned corrections can predict LLM serving latency for unseen GPUs and models, and a single measurement on the target GPU substantially improves accuracy.",
+      "upvotes": 0,
+      "arxiv_id": "2612.25078",
+      "url": "https://huggingface.co/papers/2612.25078",
+      "githubRepo": "https://github.com/ymoslem/ServeRoofline"
     },
     {
-      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
-      "summary": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization.",
+      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+      "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve throug...",
       "upvotes": 2,
-      "arxiv_id": "2612.13532",
-      "url": "https://huggingface.co/papers/2612.13532",
-      "githubRepo": "https://github.com/bl9cksheep/touch-in-the-loop-code"
+      "arxiv_id": "2612.12963",
+      "url": "https://huggingface.co/papers/2612.12963",
+      "githubRepo": "https://github.com/weikaih04/wildtrack3d"
     },
     {
-      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-      "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, ex...",
-      "upvotes": 4,
-      "arxiv_id": "2612.24800",
-      "url": "https://huggingface.co/papers/2612.24800",
-      "githubRepo": "https://github.com/InternLM/Sage-Evolve"
+      "title": "Fish Audio Automatic Turn Detection Technical Report",
+      "summary": "Fish Audio Automatic Turn Detection is an open-weight multilingual streaming turn detector that uses a causal audio encoder and hybrid language-model backbone to decide when a voice agent should speak, wait, or yield during conversations.",
+      "upvotes": 3,
+      "arxiv_id": "2612.21921",
+      "url": "https://huggingface.co/papers/2612.21921",
+      "githubRepo": null
     },
     {
-      "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
-      "summary": "Delta-Softmax Attention uses thresholded cosine erasure and page-aligned positional mechanisms to enable efficient long-context memory removal, improved test-time scaling, and frozen-model adaptation with minimal added parameters.",
-      "upvotes": 2,
-      "arxiv_id": "2612.20844",
-      "url": "https://huggingface.co/papers/2612.20844",
-      "githubRepo": "https://github.com/pgg3/delta-softmax"
-    },
-    {
-      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
-      "summary": "I-WAM explicitly supervises interaction tokens from a single human video to train a world action model that predicts robot dynamics and closed-loop actions, enabling in-context robot imitation without test-time weight updates.",
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "summary": "Visual reasoning is framed as compute-constrained active perceptual inference, where models decide what to observe, retain, and when to answer, and evaluation should test responsiveness to visual evidence under matched compute budgets.",
       "upvotes": 1,
-      "arxiv_id": "2612.21000",
-      "url": "https://huggingface.co/papers/2612.21000",
-      "githubRepo": "https://github.com/primorLee/I-WAM"
+      "arxiv_id": "2612.20089",
+      "url": "https://huggingface.co/papers/2612.20089",
+      "githubRepo": "https://github.com/isLinXu/awesome-visual-reasoning"
+    },
+    {
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "summary": "InferGen is a compiler and runtime that enables model-agnostic ad hoc inference by automatically transforming training forward computations into efficient incremental execution and lowering them to existing inference engines without modifying original model implementations.",
+      "upvotes": 1,
+      "arxiv_id": "2612.18018",
+      "url": "https://huggingface.co/papers/2612.18018",
+      "githubRepo": null
     }
   ],
   "sources": [

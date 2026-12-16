@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-16)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Nemotron 3 Ultra 550B A55B** (`Model`), **Lyria 4** (`Model`), **DeepSeek-V4.1-Flash-1214** (`Model`), **CyberSecurity-1M** (`Dataset`) |
+| 📥 **Queued for Review** | **LongCat 2.0** (`Model`), **MagicPath: Juice 1** (`Model`), **Bilge-9B-base** (`Model`), **Hunyuan3D-2.1** (`Platform`), **PD12M** (`Dataset`) |
 | 🌟 **Tool of the Day** | **DeepSeek-Coder-V2** (DeepSeek AI) — [Explore](https://github.com/deepseek-ai/DeepSeek-Coder-V2) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [Just-in-Time Worlds: An Agentic World Model That G...](https://huggingface.co/papers/2612.22951) |
-| 🛡️ **Catalog Links Checked** | **25/25** operational |
-| 🕒 **Last Synchronized** | `Wed, 16 Dec 2026 04:38:31 GMT` |
+| 📜 **Top Daily Paper** | [Estimating LLM Serving Latency Near and Beyond the...](https://huggingface.co/papers/2612.25078) |
+| 🛡️ **Catalog Links Checked** | **22/25** operational |
+| 🕒 **Last Synchronized** | `Wed, 16 Dec 2026 15:45:38 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

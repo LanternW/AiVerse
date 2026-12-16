@@ -1,7 +1,23 @@
 {
-  "timestamp": "2026-12-16T04:37:35.214Z",
+  "timestamp": "2026-12-16T15:44:37.471Z",
   "checked": 25,
-  "healthy": 25,
-  "broken": 0,
-  "issues": []
+  "healthy": 22,
+  "broken": 3,
+  "issues": [
+    {
+      "name": "Mistral Le Chat",
+      "url": "https://chat.mistral.ai",
+      "status": 403
+    },
+    {
+      "name": "Arena-Hard-Auto",
+      "url": "https://github.com/sunshanghai/arena-hard-auto",
+      "status": 404
+    },
+    {
+      "name": "RAGLight",
+      "url": "https://github.com/Bessouat40/RAGLight",
+      "status": "Timeout"
+    }
+  ]
 }

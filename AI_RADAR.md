@@ -2,41 +2,48 @@
 
 > Continuous multi-platform intelligence and ecosystem radar syncing top models, platforms, frameworks, research papers, catalog metrics, and repository health across Artificial Analysis, OpenRouter, Hugging Face, and GitHub.
 
-*Last Synchronized: `Wed, 16 Dec 2026 04:38:31 GMT`*
+*Last Synchronized: `Wed, 16 Dec 2026 15:45:38 GMT`*
 
 ---
 
-## 📥 Newly Queued Assets for Review (4)
+## 📥 Newly Queued Assets for Review (5)
 
 > Discovered automatically by Daily Pulse and queued in the Request List for manual administrator verification before public release.
 
-### **Nemotron 3 Ultra 550B A55B** (`Model` • *NVIDIA*)
-> Frontier Research model by NVIDIA benchmarked on Artificial Analysis with an Intelligence Index of 11.8 and a verified 262k Context window.
+### **LongCat 2.0** (`Model` • *Meituan (LongCat)*)
+> Frontier Research model by Meituan (LongCat) benchmarked on Artificial Analysis and a verified 1000k Context window.
 
 - 🏷️ **Domain & License**: `Research` • `Open Weights` (2026)
-- ⚡ **Metrics**: `Context Window: 262k Context, Intelligence Index: 11.8, Benchmarked on Artificial Analysis Leaderboard`
-- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b](https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b)
+- ⚡ **Metrics**: `Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard`
+- 🔗 **Resource Link**: [https://artificialanalysis.ai/models/longcat-2-0](https://artificialanalysis.ai/models/longcat-2-0)
 
-### **Lyria 4** (`Model` • *Google DeepMind*)
-> Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API.
+### **MagicPath: Juice 1** (`Model` • *juice*)
+> Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete.
 
-- 🏷️ **Domain & License**: `NLP` • `Proprietary` (2026)
-- ⚡ **Metrics**: `Context Window: 1049k Context, Available across global OpenRouter inference nodes.`
-- 🔗 **Resource Link**: [https://openrouter.ai/google/lyria-4](https://openrouter.ai/google/lyria-4)
+- 🏷️ **Domain & License**: `Multimodal` • `Proprietary` (2026)
+- ⚡ **Metrics**: `Context Window: 32k Context, Available across global OpenRouter inference nodes.`
+- 🔗 **Resource Link**: [https://openrouter.ai/juice/juice-1](https://openrouter.ai/juice/juice-1)
 
-### **DeepSeek-V4.1-Flash-1214** (`Model` • *DeepSeek AI*)
-> Open-weights Multimodal model developed by DeepSeek AI.
+### **Bilge-9B-base** (`Model` • *BILGEM-AI*)
+> Open-weights NLP model developed by BILGEM-AI (9B params).
 
-- 🏷️ **Domain & License**: `Multimodal` • `MIT` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 2,918, Downloads: 22,018`
-- 🔗 **Resource Link**: [https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- 🏷️ **Domain & License**: `NLP` • `Open Weights` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 567, Downloads: 6,670`
+- 🔗 **Resource Link**: [https://huggingface.co/BILGEM-AI/Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base)
 
-### **CyberSecurity-1M** (`Dataset` • *WhitzardAgent*)
-> CyberSecurity-1M A large-scale, multi-source cybersecurity knowledge dataset containing 1.19M records across 16 categories, collected exclusively for academic, non-commercial research purposes. Last updated: 2026-05-27. Disclaimer: This dataset is provided for academic research only. All content is aggregated from publicly available sources. The views, opinions, and information expressed in the dataset content do not represent the views or positions of the research team. The… See the full description on the dataset page:.
+### **Hunyuan3D-2.1** (`Platform` • *Tencent*)
+> Interactive multimodal showcase hosted by Tencent on Hugging Face Spaces.
 
-- 🏷️ **Domain & License**: `NLP` • `Apache-2.0` (2026)
-- ⚡ **Metrics**: `Hugging Face Likes: 320, Downloads: 2,118`
-- 🔗 **Resource Link**: [https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-1M](https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-1M)
+- 🏷️ **Domain & License**: `Multimodal` • `Community Hosted` (2026)
+- ⚡ **Metrics**: `Hugging Face Space Likes: 2,522`
+- 🔗 **Resource Link**: [https://huggingface.co/spaces/tencent/Hunyuan3D-2.1](https://huggingface.co/spaces/tencent/Hunyuan3D-2.1)
+
+### **PD12M** (`Dataset` • *Spawning*)
+> PD12M Summary At 12.4 million image-caption pairs, PD12M is the largest public domain image-text dataset to date, with sufficient size to train foundation models while minimizing copyright concerns. Through the Source.Plus platform, we also introduce novel, community-driven dataset governance mechanisms that reduce harm and support reproducibility over time. Jordan Meyer Nicholas Padgett Cullen Miller Laura Exline Paper Datasheet Project… See the full description on the dataset page:.
+
+- 🏷️ **Domain & License**: `Computer Vision` • `CDLA-Permissive-2.0` (2026)
+- ⚡ **Metrics**: `Hugging Face Likes: 232, Downloads: 21,173`
+- 🔗 **Resource Link**: [https://huggingface.co/datasets/Spawning/PD12M](https://huggingface.co/datasets/Spawning/PD12M)
 
 ---
 
@@ -61,10 +68,10 @@
 | **Lyria 4** | `OpenRouter` | Google DeepMind (Cloud Model API) | ❤️ 120 · 📥 1,048,576 | [View](https://openrouter.ai/google/lyria-4) |
 | **MagicPath: Juice 1** | `OpenRouter` | juice (Cloud Model API) | ❤️ 120 · 📥 32,000 | [View](https://openrouter.ai/juice/juice-1) |
 | **Qwen3.8 Flash Next** | `OpenRouter` | Alibaba (Qwen) (Cloud Model API) | ❤️ 120 · 📥 262,144 | [View](https://openrouter.ai/qwen/qwen3.8-flash-next) |
-| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 2,918 · 📥 22,018 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
-| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 9,972 · 📥 331,870 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| **ideogram-ai/Ideogram-4.6-dev** | `Hugging Face` | ideogram-ai (image-to-image) | ❤️ 1,227 · 📥 7,989 | [View](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
-| **ACE-Music/ACE-Music-V1-Flash** | `Hugging Face` | ACE-Music (text-to-audio) | ❤️ 891 · 📥 6,745 | [View](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
+| **deepseek-ai/DeepSeek-V4.1-Flash-1214** | `Hugging Face` | DeepSeek AI (image-text-to-text) | ❤️ 3,118 · 📥 44,508 | [View](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
+| **Qwen/Qwen4-35B-A3B** | `Hugging Face` | Alibaba (Qwen) (image-text-to-text) | ❤️ 10,074 · 📥 355,962 | [View](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| **ideogram-ai/Ideogram-4.6-dev** | `Hugging Face` | ideogram-ai (image-to-image) | ❤️ 1,262 · 📥 8,624 | [View](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) |
+| **ACE-Music/ACE-Music-V1-Flash** | `Hugging Face` | ACE-Music (text-to-audio) | ❤️ 931 · 📥 7,849 | [View](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) |
 
 
 ---
@@ -74,11 +81,11 @@
 
 | Paper | Upvotes | Summary | Link |
 | :--- | :--- | :--- | :--- |
-| **Just-in-Time Worlds: An Agentic World Model That Grows Where You Go** | 👍 1 | JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations. | [Read](https://huggingface.co/papers/2612.22951) |
-| **Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation** | 👍 2 | A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization. | [Read](https://huggingface.co/papers/2612.13532) |
-| **Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation** | 👍 4 | Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, ex... | [Read](https://huggingface.co/papers/2612.24800) |
-| **Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling** | 👍 2 | Delta-Softmax Attention uses thresholded cosine erasure and page-aligned positional mechanisms to enable efficient long-context memory removal, improved test-time scaling, and frozen-model adaptation with minimal added parameters. | [Read](https://huggingface.co/papers/2612.20844) |
-| **I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens** | 👍 1 | I-WAM explicitly supervises interaction tokens from a single human video to train a world action model that predicts robot dynamics and closed-loop actions, enabling in-context robot imitation without test-time weight updates. | [Read](https://huggingface.co/papers/2612.21000) |
+| **Estimating LLM Serving Latency Near and Beyond the Training Data** | 👍 0 | A roofline-based estimator with learned corrections can predict LLM serving latency for unseen GPUs and models, and a single measurement on the target GPU substantially improves accuracy. | [Read](https://huggingface.co/papers/2612.25078) |
+| **WildTrack3D: Metric 3D Tracking in the Wild** | 👍 2 | To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve throug... | [Read](https://huggingface.co/papers/2612.12963) |
+| **Fish Audio Automatic Turn Detection Technical Report** | 👍 3 | Fish Audio Automatic Turn Detection is an open-weight multilingual streaming turn detector that uses a causal audio encoder and hybrid language-model backbone to decide when a voice agent should speak, wait, or yield during conversations. | [Read](https://huggingface.co/papers/2612.21921) |
+| **Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap** | 👍 1 | Visual reasoning is framed as compute-constrained active perceptual inference, where models decide what to observe, retain, and when to answer, and evaluation should test responsiveness to visual evidence under matched compute budgets. | [Read](https://huggingface.co/papers/2612.20089) |
+| **No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference** | 👍 1 | InferGen is a compiler and runtime that enables model-agnostic ad hoc inference by automatically transforming training forward computations into efficient incremental execution and lowering them to existing inference engines without modifying original model implementations. | [Read](https://huggingface.co/papers/2612.18018) |
 
 
 ---
@@ -91,7 +98,7 @@
 ---
 
 ## 🛡️ System & Ecosystem Health
-- **Sample Link Health Check**: `25/25` healthy verified (`0` flagged / timed out)
+- **Sample Link Health Check**: `22/25` healthy verified (`3` flagged / timed out)
 - **Dependency Security**: `44` advisories flagged across `578` dependencies (`2` critical, `27` high)
 
 ---

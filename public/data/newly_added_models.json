@@ -4,6 +4,141 @@
     "status": "queued_in_review_list",
     "assets": [
       {
+        "name": "LongCat 2.0",
+        "type": "Model",
+        "summary": "Frontier Research model by Meituan (LongCat) benchmarked on Artificial Analysis and a verified 1000k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Meituan (LongCat)",
+        "size": "1000k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Meituan (LongCat), featuring native 1000k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/longcat-2-0",
+        "benchmarks": "Context Window: 1000k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/longcat-2-0",
+        "citations": [
+          {
+            "text": "LongCat 2.0 on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/longcat-2-0"
+          },
+          {
+            "text": "LongCat 2.0 Inference Providers",
+            "url": "https://artificialanalysis.ai/models/longcat-2-0/providers"
+          }
+        ],
+        "description": "Frontier Research model by Meituan (LongCat) benchmarked on Artificial Analysis and a verified 1000k Context window."
+      },
+      {
+        "name": "MagicPath: Juice 1",
+        "type": "Model",
+        "summary": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete.",
+        "task": "Multimodal",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "juice",
+        "size": "32k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 32k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"juice/juice-1\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 32k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/juice/juice-1",
+        "citations": [
+          {
+            "text": "MagicPath: Juice 1 on OpenRouter",
+            "url": "https://openrouter.ai/juice/juice-1"
+          }
+        ],
+        "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete."
+      },
+      {
+        "name": "Bilge-9B-base",
+        "type": "Model",
+        "summary": "Open-weights NLP model developed by BILGEM-AI (9B params).",
+        "task": "NLP",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "BILGEM-AI",
+        "size": "9B params",
+        "architecture": "BILGEM-AI text generation architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"BILGEM-AI/Bilge-9B-base\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"BILGEM-AI/Bilge-9B-base\")",
+        "benchmarks": "Hugging Face Likes: 567, Downloads: 6,670",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+        "citations": [
+          {
+            "text": "BILGEM-AI/Bilge-9B-base on Hugging Face",
+            "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base"
+          }
+        ],
+        "description": "Open-weights NLP model developed by BILGEM-AI (9B params)."
+      },
+      {
+        "name": "Hunyuan3D-2.1",
+        "type": "Platform",
+        "summary": "Interactive multimodal showcase hosted by Tencent on Hugging Face Spaces.",
+        "task": "Multimodal",
+        "license": "Community Hosted",
+        "year": 2026,
+        "org": "Tencent",
+        "size": "GRADIO Platform",
+        "architecture": "GRADIO cloud runtime container with interactive browser interface.",
+        "usage": "Launch and explore the platform directly in your browser: https://huggingface.co/spaces/tencent/Hunyuan3D-2.1",
+        "benchmarks": "Hugging Face Space Likes: 2,522",
+        "limitations": "Cloud container subject to community traffic quotas and queue times.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/spaces/tencent/Hunyuan3D-2.1",
+        "citations": [
+          {
+            "text": "tencent/Hunyuan3D-2.1 on Hugging Face Spaces",
+            "url": "https://huggingface.co/spaces/tencent/Hunyuan3D-2.1"
+          }
+        ],
+        "description": "Interactive multimodal showcase hosted by Tencent on Hugging Face Spaces."
+      },
+      {
+        "name": "PD12M",
+        "type": "Dataset",
+        "summary": "PD12M Summary At 12.4 million image-caption pairs, PD12M is the largest public domain image-text dataset to date, with sufficient size to train foundation models while minimizing copyright concerns. Through the Source.Plus platform, we also introduce novel, community-driven dataset governance mechanisms that reduce harm and support reproducibility over time. Jordan Meyer Nicholas Padgett Cullen Miller Laura Exline Paper Datasheet Project… See the full description on the dataset page:.",
+        "task": "Computer Vision",
+        "license": "CDLA-Permissive-2.0",
+        "year": 2026,
+        "org": "Spawning",
+        "size": "10M<n<100M",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"Spawning/PD12M\")",
+        "benchmarks": "Hugging Face Likes: 232, Downloads: 21,173",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/Spawning/PD12M",
+        "citations": [
+          {
+            "text": "Spawning/PD12M on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/Spawning/PD12M"
+          }
+        ],
+        "description": "PD12M Summary At 12.4 million image-caption pairs, PD12M is the largest public domain image-text dataset to date, with sufficient size to train foundation models while minimizing copyright concerns. Through the Source.Plus platform, we also introduce novel, community-driven dataset governance mechanisms that reduce harm and support reproducibility over time. Jordan Meyer Nicholas Padgett Cullen Miller Laura Exline Paper Datasheet Project… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
         "name": "Nemotron 3 Ultra 550B A55B",
         "type": "Model",
         "summary": "Frontier Research model by NVIDIA benchmarked on Artificial Analysis with an Intelligence Index of 11.8 and a verified 262k Context window.",
@@ -8039,37 +8174,6 @@
         "popular": false,
         "approved": true,
         "description": "FineDNA is the training data of Carbon-X, the model that taught Qwen3-14B to read DNA, for all three of its training stages. Each stage is a group of configs:.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-01",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "FineART",
-        "org": "LeRobot",
-        "type": "Dataset",
-        "task": "Computer Vision",
-        "license": "CC-BY-4.0",
-        "year": 2026,
-        "size": "100M<n<1B",
-        "summary": "FineART: Fine-Grained Annotated Robotic Trajectory Dataset FineART is co-released by Scale AI and Hugging Face LeRobot. The data was collected and annotated by the Ph.",
-        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
-        "usage": "from datasets import load_dataset\r\n\r\ndataset = load_dataset(\"lerobot/FineART\")",
-        "benchmarks": "Trending Score: 18, Likes: 32, Downloads: 481,434",
-        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
-        "url": "https://huggingface.co/datasets/lerobot/FineART",
-        "citations": [
-          {
-            "url": "https://huggingface.co/datasets/lerobot/FineART",
-            "text": "lerobot/FineART on Hugging Face Datasets"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "FineART: Fine-Grained Annotated Robotic Trajectory Dataset FineART is co-released by Scale AI and Hugging Face LeRobot. The data was collected and annotated by the Ph.",
         "submitted_by": "daily-pulse-bot"
       }
     ]
