@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T15:44:37.294Z",
+  "timestamp": "2026-12-16T23:18:28.036Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3118,
+      "likes": 3242,
       "downloads": 44508,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -67,70 +67,70 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10074,
+      "likes": 10157,
       "downloads": 355962,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face"
     },
     {
-      "id": "ideogram-ai/Ideogram-4.6-dev",
-      "author": "ideogram-ai",
-      "likes": 1262,
-      "downloads": 8624,
-      "pipeline_tag": "image-to-image",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "source": "Hugging Face"
-    },
-    {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 931,
+      "likes": 971,
       "downloads": 7849,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "source": "Hugging Face"
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "author": "ideogram-ai",
+      "likes": 1300,
+      "downloads": 8624,
+      "pipeline_tag": "image-to-image",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "source": "Hugging Face"
     }
   ],
   "papers": [
     {
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-      "summary": "A roofline-based estimator with learned corrections can predict LLM serving latency for unseen GPUs and models, and a single measurement on the target GPU substantially improves accuracy.",
-      "upvotes": 0,
-      "arxiv_id": "2612.25078",
-      "url": "https://huggingface.co/papers/2612.25078",
-      "githubRepo": "https://github.com/ymoslem/ServeRoofline"
-    },
-    {
-      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
-      "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve throug...",
-      "upvotes": 2,
-      "arxiv_id": "2612.12963",
-      "url": "https://huggingface.co/papers/2612.12963",
-      "githubRepo": "https://github.com/weikaih04/wildtrack3d"
-    },
-    {
-      "title": "Fish Audio Automatic Turn Detection Technical Report",
-      "summary": "Fish Audio Automatic Turn Detection is an open-weight multilingual streaming turn detector that uses a causal audio encoder and hybrid language-model backbone to decide when a voice agent should speak, wait, or yield during conversations.",
-      "upvotes": 3,
-      "arxiv_id": "2612.21921",
-      "url": "https://huggingface.co/papers/2612.21921",
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+      "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. ...",
+      "upvotes": 1,
+      "arxiv_id": "2612.24939",
+      "url": "https://huggingface.co/papers/2612.24939",
       "githubRepo": null
     },
     {
-      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
-      "summary": "Visual reasoning is framed as compute-constrained active perceptual inference, where models decide what to observe, retain, and when to answer, and evaluation should test responsiveness to visual evidence under matched compute budgets.",
-      "upvotes": 1,
-      "arxiv_id": "2612.20089",
-      "url": "https://huggingface.co/papers/2612.20089",
-      "githubRepo": "https://github.com/isLinXu/awesome-visual-reasoning"
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "summary": "IDEdit is a task-aware, 4D-informed preservation score that uses spatial masking, monocular depth estimation, and optical flow to evaluate and improve instruction-based video editing via preservation-guided data curation and reinforcement fine-tuning.",
+      "upvotes": 2,
+      "arxiv_id": "2612.25016",
+      "url": "https://huggingface.co/papers/2612.25016",
+      "githubRepo": null
     },
     {
-      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
-      "summary": "InferGen is a compiler and runtime that enables model-agnostic ad hoc inference by automatically transforming training forward computations into efficient incremental execution and lowering them to existing inference engines without modifying original model implementations.",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "summary": "SkillRefiner refines deployed agent skills offline from historical execution traces and observed outcomes, improving performance across spreadsheet manipulation, mathematical reasoning, and production pull-request review while using fewer refinement tokens than competing methods.",
+      "upvotes": 2,
+      "arxiv_id": "2612.22969",
+      "url": "https://huggingface.co/papers/2612.22969",
+      "githubRepo": "https://github.com/OpenHands/SkillRefiner"
+    },
+    {
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "summary": "Theta is a family of transformer autoencoders pretrained on weight tokens from many open-weight neural networks to compress arbitrary network weights into a differentiable latent space and decode them into functional weights, enabling embedding, reconstruction/refinement, and latent optimization.",
+      "upvotes": 6,
+      "arxiv_id": "2612.25075",
+      "url": "https://huggingface.co/papers/2612.25075",
+      "githubRepo": "https://github.com/weightspacelabs/theta"
+    },
+    {
+      "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+      "summary": "STAMP is a two-stage proposer-planner co-evolution framework that adaptively synthesizes training tasks using difficulty-anchor and state-aware rewards, improving multimodal planning across video-based goal-oriented planning, visual puzzle solving, and embodied robot manipulation without direct training on annotated benchmark videos.",
       "upvotes": 1,
-      "arxiv_id": "2612.18018",
-      "url": "https://huggingface.co/papers/2612.18018",
+      "arxiv_id": "2612.12715",
+      "url": "https://huggingface.co/papers/2612.12715",
       "githubRepo": null
     }
   ],

@@ -1,23 +1,18 @@
 {
-  "timestamp": "2026-12-16T15:44:37.471Z",
+  "timestamp": "2026-12-16T23:18:28.346Z",
   "checked": 25,
-  "healthy": 22,
-  "broken": 3,
+  "healthy": 23,
+  "broken": 2,
   "issues": [
     {
-      "name": "Mistral Le Chat",
-      "url": "https://chat.mistral.ai",
+      "name": "Midjourney v6",
+      "url": "https://www.midjourney.com/",
       "status": 403
     },
     {
-      "name": "Arena-Hard-Auto",
-      "url": "https://github.com/sunshanghai/arena-hard-auto",
-      "status": 404
-    },
-    {
-      "name": "RAGLight",
-      "url": "https://github.com/Bessouat40/RAGLight",
-      "status": "Timeout"
+      "name": "Tabnine",
+      "url": "https://www.tabnine.com",
+      "status": "Network Error"
     }
   ]
 }

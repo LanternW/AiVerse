@@ -1,5 +1,113 @@
 [
   {
+    "name": "historical-newspaper-photographs",
+    "type": "Dataset",
+    "summary": "Historical Newspaper Photographs (1890–1969) 1,210,054 cropped historical newspaper photographs extracted from public-domain European and American newspapers spanning 1890–1969, combining Europeana Newspapers (218,952 photographs, Public Domain Mark 1.0) and Digital Commonwealth (991,102 photographs from Massachusetts newspapers, CC0 1.0). Explore the collection live — by multilingual text search, visual similarity, or jumping back onto each original IIIF newspaper page — in… See the full description on the dataset page:.",
+    "task": "Computer Vision",
+    "license": "CC0-1.0",
+    "year": 2026,
+    "org": "biglam",
+    "size": "1M<n<10M",
+    "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+    "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"biglam/historical-newspaper-photographs\")",
+    "benchmarks": "Hugging Face Likes: 169, Downloads: 3,110",
+    "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/datasets/biglam/historical-newspaper-photographs",
+    "citations": [
+      {
+        "text": "biglam/historical-newspaper-photographs on Hugging Face Datasets",
+        "url": "https://huggingface.co/datasets/biglam/historical-newspaper-photographs"
+      }
+    ],
+    "description": "Historical Newspaper Photographs (1890–1969) 1,210,054 cropped historical newspaper photographs extracted from public-domain European and American newspapers spanning 1890–1969, combining Europeana Newspapers (218,952 photographs, Public Domain Mark 1.0) and Digital Commonwealth (991,102 photographs from Massachusetts newspapers, CC0 1.0). Explore the collection live — by multilingual text search, visual similarity, or jumping back onto each original IIIF newspaper page — in… See the full description on the dataset page:.",
+    "created_at": "2026-12-16T23:18:28.010Z"
+  },
+  {
+    "name": "grog3d",
+    "type": "Model",
+    "summary": "Open-weights NLP model developed by Meta AI.",
+    "task": "NLP",
+    "license": "fair-noncommercial-research-license",
+    "year": 2026,
+    "org": "Meta AI",
+    "size": "Open Weights",
+    "architecture": "Meta AI image to 3d architecture with open weights.",
+    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"facebook/grog3d\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"facebook/grog3d\")",
+    "benchmarks": "Hugging Face Likes: 455, Downloads: 862",
+    "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://huggingface.co/facebook/grog3d",
+    "citations": [
+      {
+        "text": "facebook/grog3d on Hugging Face",
+        "url": "https://huggingface.co/facebook/grog3d"
+      }
+    ],
+    "description": "Open-weights NLP model developed by Meta AI.",
+    "created_at": "2026-12-16T23:18:28.010Z"
+  },
+  {
+    "name": "Muse Ember 1.1",
+    "type": "Model",
+    "summary": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember).",
+    "task": "AI Coding",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Meta AI",
+    "size": "1049k Context · Available via API",
+    "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+    "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"meta/muse-ember-1.1\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+    "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+    "limitations": "Requires OpenRouter API key and token credits.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://openrouter.ai/meta/muse-ember-1.1",
+    "citations": [
+      {
+        "text": "Muse Ember 1.1 on OpenRouter",
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      }
+    ],
+    "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember).",
+    "created_at": "2026-12-16T23:18:28.010Z"
+  },
+  {
+    "name": "JoyAI-VL-Preview",
+    "type": "Model",
+    "summary": "Frontier Multimodal model by Joy Future Academy benchmarked on Artificial Analysis with an Intelligence Index of 27.9 and a verified 1049k Context window.",
+    "task": "Multimodal",
+    "license": "Proprietary",
+    "year": 2026,
+    "org": "Joy Future Academy",
+    "size": "1049k Context · Proprietary Model",
+    "architecture": "Proprietary frontier neural architecture developed by Joy Future Academy, featuring native 1049k Context token window support and optimized reasoning chains.",
+    "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/joyai-vl",
+    "benchmarks": "Context Window: 1049k Context, Intelligence Index: 27.9, Benchmarked on Artificial Analysis Leaderboard",
+    "limitations": "Cloud API access subject to provider rate limits and compute quotas.",
+    "popular": false,
+    "approved": false,
+    "submitted_by": "daily-pulse-bot",
+    "url": "https://artificialanalysis.ai/models/joyai-vl",
+    "citations": [
+      {
+        "text": "JoyAI-VL-Preview on Artificial Analysis Benchmark",
+        "url": "https://artificialanalysis.ai/models/joyai-vl"
+      },
+      {
+        "text": "JoyAI-VL-Preview Inference Providers",
+        "url": "https://artificialanalysis.ai/models/joyai-vl/providers"
+      }
+    ],
+    "description": "Frontier Multimodal model by Joy Future Academy benchmarked on Artificial Analysis with an Intelligence Index of 27.9 and a verified 1049k Context window.",
+    "created_at": "2026-12-16T23:18:28.010Z"
+  },
+  {
     "name": "PD12M",
     "type": "Dataset",
     "summary": "PD12M Summary At 12.4 million image-caption pairs, PD12M is the largest public domain image-text dataset to date, with sufficient size to train foundation models while minimizing copyright concerns. Through the Source.Plus platform, we also introduce novel, community-driven dataset governance mechanisms that reduce harm and support reproducibility over time. Jordan Meyer Nicholas Padgett Cullen Miller Laura Exline Paper Datasheet Project… See the full description on the dataset page:.",
