@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1797506702429_7kqsl",
+    "created_at": "2026-12-17T11:25:02.429Z",
+    "timestamp": "2026-12-17T11:25:02.429Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): Granite 4.0 H Small, Pareto Latest, realtime1-mini-thinker, nibbling-environments. Checked health for 25 links (1 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 47496ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "Granite 4.0 H Small",
+          "type": "Model",
+          "org": "IBM"
+        },
+        {
+          "name": "Pareto Latest",
+          "type": "Model",
+          "org": "~unbiased"
+        },
+        {
+          "name": "realtime1-mini-thinker",
+          "type": "Model",
+          "org": "Fish Audio"
+        },
+        {
+          "name": "nibbling-environments",
+          "type": "Dataset",
+          "org": "baselabs"
+        }
+      ],
+      "brokenLinks": 1,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 47496,
+      "runId": "50041569347",
+      "runNumber": "196",
+      "sha": "ea53122",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797504026201_b8pdq",
     "created_at": "2026-12-17T10:40:26.201Z",
     "timestamp": "2026-12-17T10:40:26.201Z",
@@ -4004,29 +4052,6 @@
       "sha": "c7ddb83",
       "ref": "refs/heads/main",
       "workflow": "AI Radar & Ecosystem Sync"
-    }
-  },
-  {
-    "id": "action_1794831027753_7p46c",
-    "created_at": "2026-11-16T12:10:27.753Z",
-    "timestamp": "2026-11-16T12:10:27.753Z",
-    "workflow": "Leaderboard Sync",
-    "action": "LEADERBOARD_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "Leaderboard Sync completed: 137 benchmarked frontier models active",
-    "details": "Ingested live data from Artificial Analysis (118 models updated) and OpenRouter (0 pricing metrics updated). Sorted and compiled into src/data/leaderboardData.ts in 413ms.",
-    "metadata": {
-      "totalModels": 137,
-      "liveScraped": 118,
-      "priceUpdates": 0,
-      "durationMs": 413,
-      "targetFile": "src/data/leaderboardData.ts",
-      "runId": "43864054111",
-      "runNumber": "3",
-      "sha": "8566715",
-      "ref": "refs/heads/main",
-      "workflow": "Leaderboard Sync"
     }
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T04:15:29.766Z",
+  "timestamp": "2026-12-17T11:24:16.471Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -47,18 +47,18 @@
       "source": "OpenRouter"
     },
     {
-      "id": "Qwen3.8 Flash Next",
-      "author": "Alibaba (Qwen)",
+      "id": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "author": "DeepSeek AI",
       "likes": 120,
-      "downloads": 262144,
+      "downloads": 1048576,
       "pipeline_tag": "Cloud Model API",
-      "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "source": "OpenRouter"
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3315,
+      "likes": 3409,
       "downloads": 44508,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -67,7 +67,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10204,
+      "likes": 10276,
       "downloads": 355962,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -76,7 +76,7 @@
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 993,
+      "likes": 1027,
       "downloads": 7849,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
@@ -85,7 +85,7 @@
     {
       "id": "ideogram-ai/Ideogram-4.6-dev",
       "author": "ideogram-ai",
-      "likes": 1316,
+      "likes": 1325,
       "downloads": 8624,
       "pipeline_tag": "image-to-image",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-      "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+      "title": "Implicit Neural Tokenizers",
+      "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model h...",
+      "upvotes": 0,
+      "arxiv_id": "2612.26601",
+      "url": "https://huggingface.co/papers/2612.26601",
+      "githubRepo": "https://github.com/bminixhofer/implicit-neural-tokenizers"
+    },
+    {
+      "title": "NanoRelive: Interactive Video Replay in Real Time",
+      "summary": "A framework stores scenes as editable Gaussian proxies and compact tokens to enable real-time, high-fidelity video replay and object editing across static and dynamic scenes.",
       "upvotes": 1,
-      "arxiv_id": "2612.11568",
-      "url": "https://huggingface.co/papers/2612.11568",
-      "githubRepo": "https://github.com/Linxi000/attention-misalignment"
+      "arxiv_id": "2612.27224",
+      "url": "https://huggingface.co/papers/2612.27224",
+      "githubRepo": "https://github.com/fanegg/NanoRelive"
     },
     {
-      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-      "summary": "VideoFoundry is a self-evolving agentic data engine that automates video collection and annotation using verifier feedback to improve target VideoLLM performance across diverse domains, outperforming human annotation at lower cost and faster speed.",
-      "upvotes": 6,
-      "arxiv_id": "2612.26190",
-      "url": "https://huggingface.co/papers/2612.26190",
-      "githubRepo": null
+      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+      "summary": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen...",
+      "upvotes": 0,
+      "arxiv_id": "2612.09835",
+      "url": "https://huggingface.co/papers/2612.09835",
+      "githubRepo": "https://github.com/k-Jayus/CLB"
     },
     {
-      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
-      "summary": "A closed-loop multi-objective framework uses an evolving Pareto frontier and a lightweight skill base to guide harness modifications for LLM agents, improving task utility, safety, token consumption, and tool-call cost under matched budgets.",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "summary": "PLAMI is an agentic framework that plans, monitors, and intervenes with a frozen vision-language-action policy to improve long-horizon robot task success while reducing inference cost.",
       "upvotes": 1,
-      "arxiv_id": "2612.25663",
-      "url": "https://huggingface.co/papers/2612.25663",
-      "githubRepo": "https://github.com/UCSB-AI/NavRSI"
+      "arxiv_id": "2612.19034",
+      "url": "https://huggingface.co/papers/2612.19034",
+      "githubRepo": "https://github.com/sarapieri/plami"
     },
     {
-      "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
-      "summary": "PoseSpecGS aligns cameras and renders modality-specific images from shared Gaussian spectral features and response operators, enabling accurate multimodal novel-view synthesis with efficient zero-shot transfer.",
-      "upvotes": 4,
-      "arxiv_id": "2612.22300",
-      "url": "https://huggingface.co/papers/2612.22300",
-      "githubRepo": "https://github.com/zju3dv/PoseSpecGS"
-    },
-    {
-      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-      "summary": "A new benchmark of interactive toy tasks shows that frontier AI agents handle static visual perception well but struggle with active exploration and rule induction, identifying the perception-action loop as the central bottleneck.",
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "summary": "Lorikeet unifies 13 panoramic photography, perception, and editing tasks in a single multimodal framework that accepts both unstitched dual-fisheye and equirectangular inputs and uses prompt-guided generation and view-consistent text generation without task-specific heads or adapters.",
       "upvotes": 10,
-      "arxiv_id": "2612.26079",
-      "url": "https://huggingface.co/papers/2612.26079",
-      "githubRepo": "https://github.com/bijiaxihh/Toy-Challenge"
+      "arxiv_id": "2612.26249",
+      "url": "https://huggingface.co/papers/2612.26249",
+      "githubRepo": "https://github.com/iuiuJaon/Lorikeet"
     }
   ],
   "sources": [

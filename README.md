@@ -54,13 +54,13 @@ The artificial intelligence landscape moves at breakneck speed. Generic link dir
 ### ⚡ AiVerse AI Radar (2026-12-17)
 | Metric | Status / Count |
 | :--- | :--- |
-| 📥 **Queued for Review** | **Tri-21B-Think** (`Model`), **NVIDIA: Nemotron 3.5 Super VL** (`Model`), **loyal-6gb** (`Model`), **Unlimited-SVG-Bench** (`Dataset`) |
+| 📥 **Queued for Review** | **Granite 4.0 H Small** (`Model`), **Pareto Latest** (`Model`), **realtime1-mini-thinker** (`Model`), **nibbling-environments** (`Dataset`) |
 | 🌟 **Tool of the Day** | **DeepSeek-R1** (DeepSeek AI) — [Explore](https://www.deepseek.com) |
 | 🗄️ **Catalog Entries** | **569** AI assets tracked (300 featured) |
 | 🔥 **Top Trending Model** | [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) |
-| 📜 **Top Daily Paper** | [What Matters Right Now? Unpacking Attention Misali...](https://huggingface.co/papers/2612.11568) |
-| 🛡️ **Catalog Links Checked** | **23/25** operational |
-| 🕒 **Last Synchronized** | `Thu, 17 Dec 2026 04:16:03 GMT` |
+| 📜 **Top Daily Paper** | [Implicit Neural Tokenizers...](https://huggingface.co/papers/2612.26601) |
+| 🛡️ **Catalog Links Checked** | **24/25** operational |
+| 🕒 **Last Synchronized** | `Thu, 17 Dec 2026 11:25:02 GMT` |
 
 *Full intelligence metrics and paper summaries available in [AI_RADAR.md](AI_RADAR.md).*
 <!-- AI_RADAR:END -->

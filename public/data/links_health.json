@@ -1,18 +1,13 @@
 {
-  "timestamp": "2026-12-17T04:15:30.045Z",
+  "timestamp": "2026-12-17T11:24:16.725Z",
   "checked": 25,
-  "healthy": 23,
-  "broken": 2,
+  "healthy": 24,
+  "broken": 1,
   "issues": [
     {
-      "name": "Poe",
-      "url": "https://poe.com",
-      "status": 403
-    },
-    {
-      "name": "Play.ht",
-      "url": "https://play.ht",
-      "status": "Network Error"
+      "name": "Google Antigravity",
+      "url": "https://deepmind.google/technologies/antigravity",
+      "status": 404
     }
   ]
 }
