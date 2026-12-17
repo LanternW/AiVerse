@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-16T23:18:28.346Z",
+  "timestamp": "2026-12-17T04:15:30.045Z",
   "checked": 25,
   "healthy": 23,
   "broken": 2,
   "issues": [
     {
-      "name": "Midjourney v6",
-      "url": "https://www.midjourney.com/",
+      "name": "Poe",
+      "url": "https://poe.com",
       "status": 403
     },
     {
-      "name": "Tabnine",
-      "url": "https://www.tabnine.com",
+      "name": "Play.ht",
+      "url": "https://play.ht",
       "status": "Network Error"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T23:18:28.036Z",
+  "timestamp": "2026-12-17T04:15:29.766Z",
   "models": [
     {
       "id": "JT-35B-Flash",
@@ -58,7 +58,7 @@
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "author": "DeepSeek AI",
-      "likes": 3242,
+      "likes": 3315,
       "downloads": 44508,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -67,7 +67,7 @@
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "author": "Alibaba (Qwen)",
-      "likes": 10157,
+      "likes": 10204,
       "downloads": 355962,
       "pipeline_tag": "image-text-to-text",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -76,7 +76,7 @@
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "author": "ACE-Music",
-      "likes": 971,
+      "likes": 993,
       "downloads": 7849,
       "pipeline_tag": "text-to-audio",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
@@ -85,7 +85,7 @@
     {
       "id": "ideogram-ai/Ideogram-4.6-dev",
       "author": "ideogram-ai",
-      "likes": 1300,
+      "likes": 1316,
       "downloads": 8624,
       "pipeline_tag": "image-to-image",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
@@ -94,44 +94,44 @@
   ],
   "papers": [
     {
-      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
-      "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. ...",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
       "upvotes": 1,
-      "arxiv_id": "2612.24939",
-      "url": "https://huggingface.co/papers/2612.24939",
-      "githubRepo": null
+      "arxiv_id": "2612.11568",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "githubRepo": "https://github.com/Linxi000/attention-misalignment"
     },
     {
-      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-      "summary": "IDEdit is a task-aware, 4D-informed preservation score that uses spatial masking, monocular depth estimation, and optical flow to evaluate and improve instruction-based video editing via preservation-guided data curation and reinforcement fine-tuning.",
-      "upvotes": 2,
-      "arxiv_id": "2612.25016",
-      "url": "https://huggingface.co/papers/2612.25016",
-      "githubRepo": null
-    },
-    {
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "summary": "SkillRefiner refines deployed agent skills offline from historical execution traces and observed outcomes, improving performance across spreadsheet manipulation, mathematical reasoning, and production pull-request review while using fewer refinement tokens than competing methods.",
-      "upvotes": 2,
-      "arxiv_id": "2612.22969",
-      "url": "https://huggingface.co/papers/2612.22969",
-      "githubRepo": "https://github.com/OpenHands/SkillRefiner"
-    },
-    {
-      "title": "Theta: A Foundation Model of Neural Networks",
-      "summary": "Theta is a family of transformer autoencoders pretrained on weight tokens from many open-weight neural networks to compress arbitrary network weights into a differentiable latent space and decode them into functional weights, enabling embedding, reconstruction/refinement, and latent optimization.",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "summary": "VideoFoundry is a self-evolving agentic data engine that automates video collection and annotation using verifier feedback to improve target VideoLLM performance across diverse domains, outperforming human annotation at lower cost and faster speed.",
       "upvotes": 6,
-      "arxiv_id": "2612.25075",
-      "url": "https://huggingface.co/papers/2612.25075",
-      "githubRepo": "https://github.com/weightspacelabs/theta"
+      "arxiv_id": "2612.26190",
+      "url": "https://huggingface.co/papers/2612.26190",
+      "githubRepo": null
     },
     {
-      "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
-      "summary": "STAMP is a two-stage proposer-planner co-evolution framework that adaptively synthesizes training tasks using difficulty-anchor and state-aware rewards, improving multimodal planning across video-based goal-oriented planning, visual puzzle solving, and embodied robot manipulation without direct training on annotated benchmark videos.",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "summary": "A closed-loop multi-objective framework uses an evolving Pareto frontier and a lightweight skill base to guide harness modifications for LLM agents, improving task utility, safety, token consumption, and tool-call cost under matched budgets.",
       "upvotes": 1,
-      "arxiv_id": "2612.12715",
-      "url": "https://huggingface.co/papers/2612.12715",
-      "githubRepo": null
+      "arxiv_id": "2612.25663",
+      "url": "https://huggingface.co/papers/2612.25663",
+      "githubRepo": "https://github.com/UCSB-AI/NavRSI"
+    },
+    {
+      "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+      "summary": "PoseSpecGS aligns cameras and renders modality-specific images from shared Gaussian spectral features and response operators, enabling accurate multimodal novel-view synthesis with efficient zero-shot transfer.",
+      "upvotes": 4,
+      "arxiv_id": "2612.22300",
+      "url": "https://huggingface.co/papers/2612.22300",
+      "githubRepo": "https://github.com/zju3dv/PoseSpecGS"
+    },
+    {
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "summary": "A new benchmark of interactive toy tasks shows that frontier AI agents handle static visual perception well but struggle with active exploration and rule induction, identifying the perception-action loop as the central bottleneck.",
+      "upvotes": 10,
+      "arxiv_id": "2612.26079",
+      "url": "https://huggingface.co/papers/2612.26079",
+      "githubRepo": "https://github.com/bijiaxihh/Toy-Challenge"
     }
   ],
   "sources": [

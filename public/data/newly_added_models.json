@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-17",
+    "status": "queued_in_review_list",
+    "assets": [
+      {
+        "name": "Tri-21B-Think",
+        "type": "Model",
+        "summary": "Frontier Research model by Trillion Labs benchmarked on Artificial Analysis and a verified 32k Context window.",
+        "task": "Research",
+        "license": "Open Weights",
+        "year": 2026,
+        "org": "Trillion Labs",
+        "size": "32k Context · Open Model",
+        "architecture": "Open-weights frontier neural architecture developed by Trillion Labs, featuring native 32k Context token window support and optimized reasoning chains.",
+        "usage": "Explore benchmarks and inference providers directly on Artificial Analysis: https://artificialanalysis.ai/models/tri-21b-think-v0-5",
+        "benchmarks": "Context Window: 32k Context, Benchmarked on Artificial Analysis Leaderboard",
+        "limitations": "Requires multi-GPU tensor-parallel nodes or local quantization for high-throughput deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://artificialanalysis.ai/models/tri-21b-think-v0-5",
+        "citations": [
+          {
+            "text": "Tri-21B-Think on Artificial Analysis Benchmark",
+            "url": "https://artificialanalysis.ai/models/tri-21b-think-v0-5"
+          },
+          {
+            "text": "Tri-21B-Think Inference Providers",
+            "url": "https://artificialanalysis.ai/models/tri-21b-think-v0-5/providers"
+          }
+        ],
+        "description": "Frontier Research model by Trillion Labs benchmarked on Artificial Analysis and a verified 32k Context window."
+      },
+      {
+        "name": "NVIDIA: Nemotron 3.5 Super VL",
+        "type": "Model",
+        "summary": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total.",
+        "task": "Multimodal",
+        "license": "Proprietary",
+        "year": 2026,
+        "org": "NVIDIA",
+        "size": "1049k Context · Available via API",
+        "architecture": "Modern foundation model hosted on OpenRouter with native 1049k Context support and structured output generation.",
+        "usage": "import OpenAI from \"openai\";\nconst openai = new OpenAI({\n  baseURL: \"https://openrouter.ai/api/v1\",\n  apiKey: process.env.OPENROUTER_API_KEY\n});\nconst response = await openai.chat.completions.create({\n  model: \"nvidia/nemotron-3.5-super-vl\",\n  messages: [{ role: \"user\", content: \"Hello!\" }]\n});",
+        "benchmarks": "Context Window: 1049k Context, Available across global OpenRouter inference nodes.",
+        "limitations": "Requires OpenRouter API key and token credits.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl",
+        "citations": [
+          {
+            "text": "NVIDIA: Nemotron 3.5 Super VL on OpenRouter",
+            "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl"
+          }
+        ],
+        "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total."
+      },
+      {
+        "name": "loyal-6gb",
+        "type": "Model",
+        "summary": "Open-weights NLP model developed by LoyalAI.",
+        "task": "NLP",
+        "license": "Apache-2.0",
+        "year": 2026,
+        "org": "LoyalAI",
+        "size": "Open Weights",
+        "architecture": "LoyalAI text generation architecture with open weights.",
+        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\n\nmodel = AutoModelForCausalLM.from_pretrained(\"LoyalAI/loyal-6gb\", device_map=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(\"LoyalAI/loyal-6gb\")",
+        "benchmarks": "Hugging Face Likes: 302, Downloads: 1,856",
+        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "citations": [
+          {
+            "text": "LoyalAI/loyal-6gb on Hugging Face",
+            "url": "https://huggingface.co/LoyalAI/loyal-6gb"
+          }
+        ],
+        "description": "Open-weights NLP model developed by LoyalAI."
+      },
+      {
+        "name": "Unlimited-SVG-Bench",
+        "type": "Dataset",
+        "summary": "Unlimited SVG Bench Image-to-SVG evaluation · 500 images · 4 groups · 15 categories · 22,796 scored checks News · Examples · Dataset overview · Quick start · Data format · Scoring · Results · Citation Unlimited SVG Bench measures how faithfully a model redraws a reference image as a standalone SVG. Each of the 500 images has its own rubric. The questions test details such as the… See the full description on the dataset page:.",
+        "task": "Computer Vision",
+        "license": "Open Data",
+        "year": 2026,
+        "org": "ernie-research",
+        "size": "n<1K",
+        "architecture": "Parquet / Arrow structured tabular & tokenized dataset.",
+        "usage": "from datasets import load_dataset\n\ndataset = load_dataset(\"ernie-research/Unlimited-SVG-Bench\")",
+        "benchmarks": "Hugging Face Likes: 42, Downloads: 782",
+        "limitations": "Subject to licensing compliance and dataset-specific terms of use.",
+        "popular": false,
+        "approved": false,
+        "submitted_by": "daily-pulse-bot",
+        "url": "https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench",
+        "citations": [
+          {
+            "text": "ernie-research/Unlimited-SVG-Bench on Hugging Face Datasets",
+            "url": "https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench"
+          }
+        ],
+        "description": "Unlimited SVG Bench Image-to-SVG evaluation · 500 images · 4 groups · 15 categories · 22,796 scored checks News · Examples · Dataset overview · Quick start · Data format · Scoring · Results · Citation Unlimited SVG Bench measures how faithfully a model redraws a reference image as a standalone SVG. Each of the 500 images has its own rubric. The questions test details such as the… See the full description on the dataset page:."
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "status": "queued_in_review_list",
     "assets": [
@@ -8222,37 +8332,6 @@
         "popular": false,
         "approved": true,
         "description": "Open-weights Multimodal model developed by SenseNova.",
-        "submitted_by": "daily-pulse-bot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-02",
-    "status": "approved",
-    "assets": [
-      {
-        "name": "Audio8-TTS-Realistic-Air",
-        "org": "Edge0",
-        "type": "Model",
-        "task": "Audio",
-        "license": "Apache-2.0",
-        "year": 2026,
-        "size": "Open Weights",
-        "summary": "Open-weights Audio model developed by Edge0.",
-        "architecture": "Edge0 text to speech architecture with community-tuned weights.",
-        "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\n\r\nmodel = AutoModelForCausalLM.from_pretrained(\"Edge0/Audio8-TTS-Realistic-Air\", device_map=\"auto\")\r\ntokenizer = AutoTokenizer.from_pretrained(\"Edge0/Audio8-TTS-Realistic-Air\")",
-        "benchmarks": "Trending Score: 223, Likes: 241, Downloads: 7,259",
-        "limitations": "Requires GPU VRAM or quantization for efficient local deployment.",
-        "url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air",
-        "citations": [
-          {
-            "url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air",
-            "text": "Edge0/Audio8-TTS-Realistic-Air on Hugging Face"
-          }
-        ],
-        "popular": false,
-        "approved": true,
-        "description": "Open-weights Audio model developed by Edge0.",
         "submitted_by": "daily-pulse-bot"
       }
     ]

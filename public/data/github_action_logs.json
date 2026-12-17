@@ -1,5 +1,53 @@
 [
   {
+    "id": "action_1797480963466_3e67f",
+    "created_at": "2026-12-17T04:16:03.466Z",
+    "timestamp": "2026-12-17T04:16:03.466Z",
+    "workflow": "AI Radar & Ecosystem Sync",
+    "action": "AI_RADAR_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "AI Radar pulse executed: 569 entries audited, 4 new asset(s) queued",
+    "details": "Ingested 4 asset(s): Tri-21B-Think, NVIDIA: Nemotron 3.5 Super VL, loyal-6gb, Unlimited-SVG-Bench. Checked health for 25 links (2 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 35456ms.",
+    "metadata": {
+      "totalCatalogEntries": 569,
+      "newlyIngestedCount": 4,
+      "newlyIngested": [
+        {
+          "name": "Tri-21B-Think",
+          "type": "Model",
+          "org": "Trillion Labs"
+        },
+        {
+          "name": "NVIDIA: Nemotron 3.5 Super VL",
+          "type": "Model",
+          "org": "NVIDIA"
+        },
+        {
+          "name": "loyal-6gb",
+          "type": "Model",
+          "org": "LoyalAI"
+        },
+        {
+          "name": "Unlimited-SVG-Bench",
+          "type": "Dataset",
+          "org": "ernie-research"
+        }
+      ],
+      "brokenLinks": 2,
+      "trendingModels": 10,
+      "trendingPapers": 5,
+      "trendingCount": 15,
+      "securityScore": 100,
+      "durationMs": 35456,
+      "runId": "49974192145",
+      "runNumber": "195",
+      "sha": "413e8fc",
+      "ref": "refs/heads/main",
+      "workflow": "AI Radar & Ecosystem Sync"
+    }
+  },
+  {
     "id": "action_1797463166269_sqr5r",
     "created_at": "2026-12-16T23:19:26.269Z",
     "timestamp": "2026-12-16T23:19:26.269Z",
@@ -3981,54 +4029,6 @@
       "sha": "2c70f34",
       "ref": "refs/heads/main",
       "workflow": "Leaderboard Sync"
-    }
-  },
-  {
-    "id": "action_1794819237321_hdf82",
-    "created_at": "2026-11-16T08:53:57.321Z",
-    "timestamp": "2026-11-16T08:53:57.321Z",
-    "workflow": "AI Radar & Ecosystem Sync",
-    "action": "AI_RADAR_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "AI Radar pulse executed: 474 entries audited, 4 new asset(s) queued",
-    "details": "Ingested 4 asset(s): Nova 2.0 Omni, Qwen: Qwen4 Max, speaker-diarization-community-1, USDCraft-10K. Checked health for 25 links (4 broken). Trending: 10 models, 5 papers. Security score: 100%. Duration: 32140ms.",
-    "metadata": {
-      "totalCatalogEntries": 474,
-      "newlyIngestedCount": 4,
-      "newlyIngested": [
-        {
-          "name": "Nova 2.0 Omni",
-          "type": "Model",
-          "org": "Amazon"
-        },
-        {
-          "name": "Qwen: Qwen4 Max",
-          "type": "Model",
-          "org": "qwen"
-        },
-        {
-          "name": "speaker-diarization-community-1",
-          "type": "Model",
-          "org": "pyannote"
-        },
-        {
-          "name": "USDCraft-10K",
-          "type": "Dataset",
-          "org": "nvidia"
-        }
-      ],
-      "brokenLinks": 4,
-      "trendingModels": 10,
-      "trendingPapers": 5,
-      "trendingCount": 15,
-      "securityScore": 100,
-      "durationMs": 32140,
-      "runId": "43834900548",
-      "runNumber": "126",
-      "sha": "8855040",
-      "ref": "refs/heads/main",
-      "workflow": "AI Radar & Ecosystem Sync"
     }
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T23:18:28.030Z",
+  "timestamp": "2026-12-17T04:15:29.534Z",
   "totalEntries": 569,
   "popularEntries": 300,
   "totalUsers": 10,
@@ -85,27 +85,27 @@
     "Sustainable Use License": 1
   },
   "toolOfTheDay": {
-    "name": "DeepSeek-Coder-V2",
+    "name": "DeepSeek-R1",
     "org": "DeepSeek AI",
     "type": "Model",
-    "task": "AI Coding",
+    "task": "NLP",
     "license": "MIT",
-    "year": 2024,
-    "size": "236B (21B active)",
-    "summary": "Open-source mixture-of-experts code intelligence model supporting 338 programming languages and 128k context window.",
-    "architecture": "MoE Transformer initialized from DeepSeek-V2 with code & math continual pre-training.",
-    "usage": "from transformers import AutoModelForCausalLM, AutoTokenizer\r\ntokenizer = AutoTokenizer.from_pretrained(\"deepseek-ai/DeepSeek-Coder-V2-Instruct\", trust_remote_code=True)\r\nmodel = AutoModelForCausalLM.from_pretrained(\"deepseek-ai/DeepSeek-Coder-V2-Instruct\", trust_remote_code=True, device_map=\"auto\")",
-    "benchmarks": "HumanEval: 90.2%, MBPP+: 76.2%, SWE-bench: 12.7%",
-    "limitations": "High RAM/VRAM footprint for 236B model; requires distributed inference.",
-    "url": "https://github.com/deepseek-ai/DeepSeek-Coder-V2",
+    "year": 2025,
+    "size": "671B (37B active)",
+    "summary": "Breakthrough open-weights reasoning model trained via large-scale reinforcement learning (RL) without supervised fine-tuning, rivaling top proprietary reasoning models.",
+    "architecture": "DeepSeek-V3 Base + Large-scale Multi-Stage RL with self-verification reasoning.",
+    "usage": "from openai import OpenAI\r\nclient = OpenAI(api_key=\"YOUR_KEY\", base_url=\"https://api.deepseek.com\")\r\nresponse = client.chat.completions.create(\r\n  model=\"deepseek-reasoner\",\r\n  messages=[{\"role\": \"user\", \"content\": \"Solve: What is the sum of integers from 1 to 100?\"}]\r\n)",
+    "benchmarks": "AIME 2024: 79.8%, MATH-500: 97.3%, Codeforces: 96.3 percentile",
+    "limitations": "Outputs lengthy reasoning chains which increase token consumption and response latency.",
+    "url": "https://www.deepseek.com",
     "citations": [
       {
-        "url": "https://arxiv.org/abs/2406.11931",
-        "text": "DeepSeek-Coder-V2 Paper"
+        "url": "https://arxiv.org/abs/2501.12948",
+        "text": "DeepSeek-R1 Technical Report"
       }
     ],
     "popular": true,
     "approved": true,
-    "description": "Open-source mixture-of-experts code intelligence model supporting 338 programming languages and 128k context window."
+    "description": "Breakthrough open-weights reasoning model trained via large-scale reinforcement learning (RL) without supervised fine-tuning, rivaling top proprietary reasoning models."
   }
 }
