@@ -1,5 +1,26 @@
 [
   {
+    "id": "action_1797504026201_b8pdq",
+    "created_at": "2026-12-17T10:40:26.201Z",
+    "timestamp": "2026-12-17T10:40:26.201Z",
+    "workflow": "Leaderboard Sync",
+    "action": "LEADERBOARD_SYNC",
+    "status": "success",
+    "actor_email": "github-actions[bot]",
+    "summary": "Leaderboard Sync completed: 299 benchmarked frontier models active",
+    "details": "Ingested live flight data from Artificial Analysis and OpenRouter. Compiled into src/data/leaderboardData.ts in 383ms.",
+    "metadata": {
+      "totalModels": 299,
+      "durationMs": 383,
+      "targetFile": "src/data/leaderboardData.ts",
+      "runId": "50033664825",
+      "runNumber": "33",
+      "sha": "4b41c8e",
+      "ref": "refs/heads/main",
+      "workflow": "Leaderboard Sync"
+    }
+  },
+  {
     "id": "action_1797480963466_3e67f",
     "created_at": "2026-12-17T04:16:03.466Z",
     "timestamp": "2026-12-17T04:16:03.466Z",
@@ -4004,29 +4025,6 @@
       "runId": "43864054111",
       "runNumber": "3",
       "sha": "8566715",
-      "ref": "refs/heads/main",
-      "workflow": "Leaderboard Sync"
-    }
-  },
-  {
-    "id": "action_1794823515572_suyem",
-    "created_at": "2026-11-16T10:05:15.572Z",
-    "timestamp": "2026-11-16T10:05:15.572Z",
-    "workflow": "Leaderboard Sync",
-    "action": "LEADERBOARD_SYNC",
-    "status": "success",
-    "actor_email": "github-actions[bot]",
-    "summary": "Leaderboard Sync completed: 137 benchmarked frontier models active",
-    "details": "Ingested live data from Artificial Analysis (118 models updated) and OpenRouter (1 pricing metrics updated). Sorted and compiled into src/data/leaderboardData.ts in 662ms.",
-    "metadata": {
-      "totalModels": 137,
-      "liveScraped": 118,
-      "priceUpdates": 1,
-      "durationMs": 662,
-      "targetFile": "src/data/leaderboardData.ts",
-      "runId": "43845470891",
-      "runNumber": "2",
-      "sha": "2c70f34",
       "ref": "refs/heads/main",
       "workflow": "Leaderboard Sync"
     }
